@@ -9,7 +9,7 @@ convention.
 ```yaml
 collectors:
   bitdefender:
-    source: locktivity/epack-collector-bitdefender@^0.1
+    source: locktivity/epack-collector-bitdefender@^0.2
     config:
       base_url: https://cloud.gravityzone.bitdefender.com/api
       level: audit
