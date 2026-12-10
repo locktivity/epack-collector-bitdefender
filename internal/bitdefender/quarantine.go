@@ -31,21 +31,21 @@ type quarantineListParams struct {
 }
 
 type quarantineListResult struct {
-	PagesCount int               `json:"pagesCount"`
+	PagesCount *int              `json:"pagesCount"`
 	Items      *[]QuarantineItem `json:"items"`
 }
 
 // QuarantineFetchCap bounds how many quarantined items the collector reads.
 const QuarantineFetchCap = 50000
 
-// ListQuarantineItems returns every quarantined item across the whole
-// company for the "computers" service (physical/virtual machines, as
-// opposed to the separate "exchange" service), 100 per page. The method
-// reports pagesCount rather than hasMoreRecords, so pages are read up to
-// pagesCount. A company with more items than QuarantineFetchCap fails the
-// read rather than be counted in part. Requires the Quarantine API. No
-// filters are applied; the collector groups results by endpoint
-// client-side, which is one call instead of one call per endpoint.
+// ListQuarantineItems returns every quarantined item across the whole company
+// for the "computers" service (physical/virtual machines, as opposed to the
+// separate "exchange" service), 100 per page. The method reports pagesCount
+// rather than hasMoreRecords, so pages are read up to pagesCount, and a page
+// without it fails the read. A company with more items than
+// QuarantineFetchCap fails the read rather than be counted in part. Requires
+// the Quarantine API. No filters are applied; the collector groups results by
+// endpoint client-side, which is one call instead of one call per endpoint.
 func (c *Client) ListQuarantineItems(ctx context.Context) ([]QuarantineItem, error) {
 	const method = "getQuarantineItemsList"
 	all := []QuarantineItem{}
@@ -57,8 +57,11 @@ func (c *Client) ListQuarantineItems(ctx context.Context) ([]QuarantineItem, err
 		if res.Items == nil {
 			return nil, invalidResponse(method, "has no items list")
 		}
+		if res.PagesCount == nil {
+			return nil, invalidResponse(method, "has no pagesCount")
+		}
 		all = append(all, *res.Items...)
-		if page >= res.PagesCount || len(*res.Items) == 0 {
+		if page >= *res.PagesCount || len(*res.Items) == 0 {
 			return all, nil
 		}
 		if len(all) >= QuarantineFetchCap {

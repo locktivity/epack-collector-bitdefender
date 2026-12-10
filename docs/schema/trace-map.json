@@ -105,7 +105,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           }
         ],
         "gaps": [
@@ -193,7 +193,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           }
         ],
         "gaps": [
@@ -359,23 +359,23 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
@@ -469,23 +469,23 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
@@ -621,11 +621,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -652,23 +652,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:242"
+            "line": "internal/bitdefender/network.go:288"
           },
           {
             "role": "condition",
@@ -708,11 +708,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -743,23 +743,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:242"
+            "line": "internal/bitdefender/network.go:288"
           },
           {
             "role": "condition",
@@ -799,11 +799,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -835,23 +835,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -895,11 +895,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -955,23 +955,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "condition",
@@ -1011,11 +1011,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1043,23 +1043,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
@@ -1099,11 +1099,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1131,23 +1131,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:240"
+            "line": "internal/bitdefender/network.go:286"
           },
           {
             "role": "condition",
@@ -1195,11 +1195,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1255,23 +1255,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:241"
+            "line": "internal/bitdefender/network.go:287"
           },
           {
             "role": "condition",
@@ -1315,11 +1315,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1371,23 +1371,23 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
@@ -1475,23 +1475,23 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
@@ -1582,27 +1582,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -1638,43 +1638,43 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:213"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/surface_collectors.go:216"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:219"
+          },
+          {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:217"
+            "line": "internal/collector/surface_collectors.go:220"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:223"
+            "line": "internal/collector/surface_collectors.go:227"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:226"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/surface_collectors.go:240"
+            "line": "internal/collector/surface_collectors.go:230"
           },
           {
             "role": "input",
             "line": "internal/collector/surface_collectors.go:244"
           },
           {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:248"
+          },
+          {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:245"
+            "line": "internal/collector/surface_collectors.go:249"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:246"
+            "line": "internal/collector/surface_collectors.go:250"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:251"
+            "line": "internal/collector/surface_collectors.go:259"
           }
         ],
         "gaps": [
@@ -1688,27 +1688,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -1744,47 +1744,47 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:213"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/surface_collectors.go:216"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:219"
+          },
+          {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:217"
+            "line": "internal/collector/surface_collectors.go:220"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:223"
+            "line": "internal/collector/surface_collectors.go:227"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:226"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/surface_collectors.go:240"
+            "line": "internal/collector/surface_collectors.go:230"
           },
           {
             "role": "input",
             "line": "internal/collector/surface_collectors.go:244"
           },
           {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:248"
+          },
+          {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:245"
+            "line": "internal/collector/surface_collectors.go:249"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:246"
+            "line": "internal/collector/surface_collectors.go:250"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:251"
+            "line": "internal/collector/surface_collectors.go:259"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/applied": {
@@ -1795,23 +1795,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:240"
+            "line": "internal/bitdefender/network.go:286"
           },
           {
             "role": "condition",
@@ -1851,11 +1851,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1863,20 +1863,20 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:218"
+            "line": "internal/collector/surface_collectors.go:221"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:221"
+            "line": "internal/collector/surface_collectors.go:224"
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/computer": {
@@ -1887,23 +1887,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "condition",
@@ -1943,11 +1943,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -1955,16 +1955,16 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:217"
+            "line": "internal/collector/surface_collectors.go:220"
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/modules_enabled": {
@@ -1975,27 +1975,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:235"
+            "line": "internal/bitdefender/network.go:281"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -2039,11 +2039,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "input",
@@ -2083,38 +2083,38 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:223"
+            "line": "internal/collector/surface_collectors.go:227"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:225"
+            "line": "internal/collector/surface_collectors.go:229"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:230"
+            "line": "internal/collector/surface_collectors.go:234"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:231"
+            "line": "internal/collector/surface_collectors.go:235"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:232"
+            "line": "internal/collector/surface_collectors.go:236"
           },
           {
             "role": "helper",
-            "line": "internal/collector/surface_collectors.go:262",
-            "end": 271
+            "line": "internal/collector/surface_collectors.go:270",
+            "end": 279
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:248",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:252",
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/modules_enabled/*": {
@@ -2126,27 +2126,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:235"
+            "line": "internal/bitdefender/network.go:281"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -2190,11 +2190,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "input",
@@ -2234,38 +2234,38 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:223"
+            "line": "internal/collector/surface_collectors.go:227"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:225"
+            "line": "internal/collector/surface_collectors.go:229"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:230"
+            "line": "internal/collector/surface_collectors.go:234"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:231"
+            "line": "internal/collector/surface_collectors.go:235"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:232"
+            "line": "internal/collector/surface_collectors.go:236"
           },
           {
             "role": "helper",
-            "line": "internal/collector/surface_collectors.go:262",
-            "end": 271
+            "line": "internal/collector/surface_collectors.go:270",
+            "end": 279
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:248",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:252",
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/policy_id": {
@@ -2276,23 +2276,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:240"
+            "line": "internal/bitdefender/network.go:286"
           },
           {
             "role": "condition",
@@ -2332,11 +2332,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -2344,20 +2344,20 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:218"
+            "line": "internal/collector/surface_collectors.go:221"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:219"
+            "line": "internal/collector/surface_collectors.go:222"
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/policies/per_endpoint/*/policy_name": {
@@ -2368,23 +2368,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:240"
+            "line": "internal/bitdefender/network.go:286"
           },
           {
             "role": "condition",
@@ -2424,11 +2424,11 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:34"
+            "line": "internal/collector/handler.go:35"
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -2436,20 +2436,20 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:216"
+            "line": "internal/collector/surface_collectors.go:219"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:218"
+            "line": "internal/collector/surface_collectors.go:221"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:220"
+            "line": "internal/collector/surface_collectors.go:223"
           }
         ],
         "gaps": [
           "internal/collector/surface_collectors.go:206",
-          "internal/collector/surface_collectors.go:253"
+          "internal/collector/surface_collectors.go:261"
         ]
       },
       "/quarantine": {
@@ -2475,23 +2475,23 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:286"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:284"
+            "line": "internal/collector/surface_collectors.go:292"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:285"
+            "line": "internal/collector/surface_collectors.go:293"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279"
+          "internal/collector/surface_collectors.go:287"
         ]
       },
       "/quarantine/per_computer": {
@@ -2518,52 +2518,56 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
             "line": "internal/collector/surface_collectors.go:286"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:294"
+          },
+          {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:297"
+            "line": "internal/collector/surface_collectors.go:305"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/surface_collectors.go:299"
+            "line": "internal/collector/surface_collectors.go:307"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:308"
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:306"
+            "line": "internal/collector/surface_collectors.go:312"
           },
           {
-            "role": "input",
-            "line": "internal/collector/surface_collectors.go:316"
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
           },
           {
             "role": "input",
             "line": "internal/collector/surface_collectors.go:319"
           },
           {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:329"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:332"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:325"
+            "line": "internal/collector/surface_collectors.go:338"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/action_status": {
@@ -2591,11 +2595,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
@@ -2603,21 +2603,29 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
+            "line": "internal/collector/surface_collectors.go:294"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:307"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:308"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:309"
+            "line": "internal/collector/surface_collectors.go:322"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/computer": {
@@ -2629,23 +2637,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "condition",
@@ -2681,49 +2689,53 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
             "line": "internal/collector/surface_collectors.go:286"
           },
           {
-            "role": "input",
-            "line": "internal/collector/surface_collectors.go:292"
-          },
-          {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:293"
-          },
-          {
-            "role": "input",
             "line": "internal/collector/surface_collectors.go:294"
           },
           {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
-          },
-          {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:299"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/surface_collectors.go:300"
           },
           {
-            "role": "assign",
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:301"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:302"
+          },
+          {
+            "role": "condition",
             "line": "internal/collector/surface_collectors.go:307"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:308"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/surface_collectors.go:312"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
+          },
+          {
+            "role": "assign",
+            "line": "internal/collector/surface_collectors.go:320"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/date": {
@@ -2751,11 +2763,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
@@ -2763,21 +2771,29 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
+            "line": "internal/collector/surface_collectors.go:294"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:307"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:308"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:310"
+            "line": "internal/collector/surface_collectors.go:323"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/file_name": {
@@ -2804,11 +2820,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
@@ -2816,30 +2828,38 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
+            "line": "internal/collector/surface_collectors.go:294"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:307"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:312"
+            "line": "internal/collector/surface_collectors.go:308"
           },
           {
-            "role": "assign",
+            "role": "condition",
             "line": "internal/collector/surface_collectors.go:313"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:325"
+          },
+          {
+            "role": "assign",
+            "line": "internal/collector/surface_collectors.go:326"
+          },
+          {
             "role": "helper",
-            "line": "internal/collector/surface_collectors.go:337",
-            "end": 340
+            "line": "internal/collector/surface_collectors.go:360",
+            "end": 363
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/file_path_hash": {
@@ -2866,11 +2886,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
@@ -2878,30 +2894,38 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
+            "line": "internal/collector/surface_collectors.go:294"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:307"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:312"
+            "line": "internal/collector/surface_collectors.go:308"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:325"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:314"
+            "line": "internal/collector/surface_collectors.go:327"
           },
           {
             "role": "helper",
-            "line": "internal/collector/surface_collectors.go:345",
-            "end": 348
+            "line": "internal/collector/surface_collectors.go:368",
+            "end": 371
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/per_computer/*/threat_name": {
@@ -2929,11 +2953,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
@@ -2941,21 +2961,29 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:298"
+            "line": "internal/collector/surface_collectors.go:294"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:300"
+            "line": "internal/collector/surface_collectors.go:307"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:308"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/surface_collectors.go:313"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:308"
+            "line": "internal/collector/surface_collectors.go:321"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279",
-          "internal/collector/surface_collectors.go:288",
-          "internal/collector/surface_collectors.go:331"
+          "internal/collector/surface_collectors.go:287",
+          "internal/collector/surface_collectors.go:296",
+          "internal/collector/surface_collectors.go:354"
         ]
       },
       "/quarantine/total_count": {
@@ -2981,19 +3009,19 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/surface_collectors.go:277"
+            "line": "internal/collector/surface_collectors.go:285"
           },
           {
             "role": "condition",
-            "line": "internal/collector/surface_collectors.go:278"
+            "line": "internal/collector/surface_collectors.go:286"
           },
           {
             "role": "assign",
-            "line": "internal/collector/surface_collectors.go:284"
+            "line": "internal/collector/surface_collectors.go:292"
           }
         ],
         "gaps": [
-          "internal/collector/surface_collectors.go:279"
+          "internal/collector/surface_collectors.go:287"
         ]
       },
       "/scope/total_managed_computers": {
@@ -3056,7 +3084,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           }
         ],
         "gaps": [
@@ -3232,47 +3260,47 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:489"
+            "line": "internal/collector/normalized.go:496"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:492"
+            "line": "internal/collector/normalized.go:499"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:500"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:494"
+            "line": "internal/collector/normalized.go:501"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:523"
+            "line": "internal/collector/normalized.go:530"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:537"
+            "line": "internal/collector/normalized.go:544"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:540"
+            "line": "internal/collector/normalized.go:550"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:567"
+            "line": "internal/collector/normalized.go:577"
           },
           {
             "role": "input",
@@ -3403,63 +3431,63 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:489"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:490"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:492"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:494"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:495"
-          },
-          {
-            "role": "input",
             "line": "internal/collector/normalized.go:496"
           },
           {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "role": "input",
+            "line": "internal/collector/normalized.go:497"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
-          },
-          {
-            "role": "assign",
-            "line": "internal/collector/normalized.go:523"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:537"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:538"
+            "line": "internal/collector/normalized.go:499"
           },
           {
-            "role": "assign",
-            "line": "internal/collector/normalized.go:540"
+            "role": "condition",
+            "line": "internal/collector/normalized.go:500"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:567"
+            "line": "internal/collector/normalized.go:501"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:502"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:503"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:527"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:528"
+          },
+          {
+            "role": "assign",
+            "line": "internal/collector/normalized.go:530"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:544"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:545"
+          },
+          {
+            "role": "assign",
+            "line": "internal/collector/normalized.go:550"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:577"
           },
           {
             "role": "input",
@@ -3501,59 +3529,47 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:235"
+            "line": "internal/bitdefender/network.go:281"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
             "line": "internal/collector/normalized.go:594"
           },
           {
-            "role": "input",
-            "line": "internal/collector/normalized.go:596"
-          },
-          {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:598"
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "input",
@@ -3565,15 +3581,27 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:611"
+            "line": "internal/collector/normalized.go:608"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:628"
+            "line": "internal/collector/normalized.go:616"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:621"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:639"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:630"
+            "line": "internal/collector/normalized.go:641"
           },
           {
             "role": "input",
@@ -3613,8 +3641,8 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/controls": {
@@ -3624,23 +3652,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -3740,15 +3768,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -3756,27 +3776,35 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
             "line": "internal/collector/normalized.go:607"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/normalized.go:614"
+            "line": "internal/collector/normalized.go:624"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:615"
+            "line": "internal/collector/normalized.go:625"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:616"
+            "line": "internal/collector/normalized.go:626"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:609"
+          "internal/collector/normalized.go:619"
         ]
       },
       "/devices/*/controls/antimalware_healthy/state": {
@@ -3788,23 +3816,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -3904,15 +3932,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -3920,7 +3940,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
@@ -3928,17 +3952,21 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:615"
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:625"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:616"
+            "line": "internal/collector/normalized.go:626"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/controls/antimalware_installed/state": {
@@ -3950,23 +3978,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -4066,15 +4094,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4082,7 +4102,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
@@ -4090,17 +4114,21 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:615"
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:625"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:616"
+            "line": "internal/collector/normalized.go:626"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/controls/edr_installed/state": {
@@ -4112,23 +4140,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -4228,15 +4256,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4244,7 +4264,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
@@ -4252,17 +4276,21 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:615"
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:625"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:616"
+            "line": "internal/collector/normalized.go:626"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/device_id": {
@@ -4273,35 +4301,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:235"
+            "line": "internal/bitdefender/network.go:281"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4309,16 +4329,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:599"
+            "line": "internal/collector/normalized.go:609"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/hostname": {
@@ -4329,35 +4357,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:236"
+            "line": "internal/bitdefender/network.go:282"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4365,16 +4385,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:600"
+            "line": "internal/collector/normalized.go:610"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/in_scope": {
@@ -4385,15 +4413,7 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4401,16 +4421,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:604"
+            "line": "internal/collector/normalized.go:614"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/last_seen_at": {
@@ -4422,19 +4450,19 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:235"
+            "line": "internal/bitdefender/network.go:281"
           },
           {
             "role": "condition",
@@ -4458,15 +4486,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4474,27 +4494,35 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:606"
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
             "line": "internal/collector/normalized.go:607"
           },
           {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:620"
+            "role": "input",
+            "line": "internal/collector/normalized.go:616"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:621"
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:631"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:632"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:622"
+            "line": "internal/collector/normalized.go:633"
           },
           {
             "role": "input",
@@ -4534,9 +4562,9 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/management_state": {
@@ -4552,15 +4580,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4568,16 +4588,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:603"
+            "line": "internal/collector/normalized.go:613"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/os_family": {
@@ -4588,23 +4616,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "helper",
@@ -4613,15 +4641,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4629,16 +4649,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:601"
+            "line": "internal/collector/normalized.go:611"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/os_name": {
@@ -4649,35 +4677,27 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4685,16 +4705,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:604"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:607"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:602"
+            "line": "internal/collector/normalized.go:612"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/protection_modules": {
@@ -4705,15 +4733,7 @@
         "code": [
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:580"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:584"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:592"
+            "line": "internal/collector/normalized.go:590"
           },
           {
             "role": "input",
@@ -4721,11 +4741,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:597"
+            "line": "internal/collector/normalized.go:602"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:606"
+            "line": "internal/collector/normalized.go:604"
           },
           {
             "role": "condition",
@@ -4733,11 +4753,19 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:618"
+            "line": "internal/collector/normalized.go:616"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:617"
+          },
+          {
+            "role": "input",
+            "line": "internal/collector/normalized.go:628"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:619"
+            "line": "internal/collector/normalized.go:629"
           },
           {
             "role": "input",
@@ -4777,9 +4805,9 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/protection_modules/*/enabled": {
@@ -4831,9 +4859,9 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/protection_modules/*/healthy": {
@@ -4845,23 +4873,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -4997,9 +5025,9 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/devices/*/protection_modules/*/kind": {
@@ -5043,9 +5071,9 @@
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:581",
-          "internal/collector/normalized.go:609",
-          "internal/collector/normalized.go:633"
+          "internal/collector/normalized.go:591",
+          "internal/collector/normalized.go:619",
+          "internal/collector/normalized.go:644"
         ]
       },
       "/fleet": {
@@ -5102,23 +5130,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "input",
@@ -5142,11 +5170,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:478"
+            "line": "internal/collector/normalized.go:481"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:479"
+            "line": "internal/collector/normalized.go:482"
           }
         ],
         "gaps": [
@@ -5161,23 +5189,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:239"
+            "line": "internal/bitdefender/network.go:285"
           },
           {
             "role": "input",
@@ -5201,11 +5229,11 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:478"
+            "line": "internal/collector/normalized.go:481"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:479"
+            "line": "internal/collector/normalized.go:482"
           }
         ],
         "gaps": [
@@ -5243,23 +5271,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "condition",
@@ -5275,31 +5303,31 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:465"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:466"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:467"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/normalized.go:468"
           },
           {
-            "role": "input",
+            "role": "condition",
             "line": "internal/collector/normalized.go:469"
           },
           {
+            "role": "input",
+            "line": "internal/collector/normalized.go:470"
+          },
+          {
             "role": "condition",
+            "line": "internal/collector/normalized.go:471"
+          },
+          {
+            "role": "input",
             "line": "internal/collector/normalized.go:472"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:475"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/normalized.go:476"
+            "line": "internal/collector/normalized.go:479"
           }
         ],
         "gaps": [
@@ -5355,43 +5383,43 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:483"
+            "line": "internal/collector/normalized.go:490"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:485"
+            "line": "internal/collector/normalized.go:492"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:486"
+            "line": "internal/collector/normalized.go:493"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:517"
+            "line": "internal/collector/normalized.go:524"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:518"
+            "line": "internal/collector/normalized.go:525"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:529"
+            "line": "internal/collector/normalized.go:536"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:530"
+            "line": "internal/collector/normalized.go:537"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:531"
+            "line": "internal/collector/normalized.go:538"
           }
         ],
         "gaps": [
@@ -5421,47 +5449,47 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:483"
+            "line": "internal/collector/normalized.go:490"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:485"
+            "line": "internal/collector/normalized.go:492"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:486"
+            "line": "internal/collector/normalized.go:493"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:517"
+            "line": "internal/collector/normalized.go:524"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:518"
+            "line": "internal/collector/normalized.go:525"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:529"
+            "line": "internal/collector/normalized.go:536"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:530"
+            "line": "internal/collector/normalized.go:537"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:531"
+            "line": "internal/collector/normalized.go:538"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_healthy_pct/failing_device_count": {
@@ -5473,23 +5501,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -5589,11 +5617,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -5601,20 +5625,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_healthy_pct/not_applicable_device_count": {
@@ -5625,7 +5653,7 @@
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_healthy_pct/passing_device_count": {
@@ -5637,23 +5665,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -5753,11 +5781,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -5765,20 +5789,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_healthy_pct/unknown_device_count": {
@@ -5790,23 +5818,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -5906,11 +5934,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -5918,20 +5942,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/normalized.go:507"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:514"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/normalized.go:508"
+            "line": "internal/collector/normalized.go:515"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_installed_pct": {
@@ -5957,47 +5985,47 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:483"
+            "line": "internal/collector/normalized.go:490"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:485"
+            "line": "internal/collector/normalized.go:492"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:486"
+            "line": "internal/collector/normalized.go:493"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:517"
+            "line": "internal/collector/normalized.go:524"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:518"
+            "line": "internal/collector/normalized.go:525"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:529"
+            "line": "internal/collector/normalized.go:536"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:530"
+            "line": "internal/collector/normalized.go:537"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:531"
+            "line": "internal/collector/normalized.go:538"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_installed_pct/failing_device_count": {
@@ -6009,23 +6037,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6125,11 +6153,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6137,20 +6161,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_installed_pct/not_applicable_device_count": {
@@ -6161,7 +6189,7 @@
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_installed_pct/passing_device_count": {
@@ -6173,23 +6201,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6289,11 +6317,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6301,20 +6325,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.antimalware_installed_pct/unknown_device_count": {
@@ -6326,23 +6354,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6442,11 +6470,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6454,20 +6478,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/normalized.go:507"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:514"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/normalized.go:508"
+            "line": "internal/collector/normalized.go:515"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.edr_installed_pct": {
@@ -6493,47 +6521,47 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:483"
+            "line": "internal/collector/normalized.go:490"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:485"
+            "line": "internal/collector/normalized.go:492"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:486"
+            "line": "internal/collector/normalized.go:493"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:517"
+            "line": "internal/collector/normalized.go:524"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:518"
+            "line": "internal/collector/normalized.go:525"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:529"
+            "line": "internal/collector/normalized.go:536"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:530"
+            "line": "internal/collector/normalized.go:537"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:531"
+            "line": "internal/collector/normalized.go:538"
           }
         ],
         "gaps": [
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.edr_installed_pct/failing_device_count": {
@@ -6545,23 +6573,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6661,11 +6689,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6673,20 +6697,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.edr_installed_pct/not_applicable_device_count": {
@@ -6697,7 +6725,7 @@
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.edr_installed_pct/passing_device_count": {
@@ -6709,23 +6737,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6825,11 +6853,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6837,20 +6861,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/metric_coverage/protection.edr_installed_pct/unknown_device_count": {
@@ -6862,23 +6890,23 @@
         "code": [
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:213"
+            "line": "internal/bitdefender/network.go:259"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:220"
+            "line": "internal/bitdefender/network.go:266"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:224"
+            "line": "internal/bitdefender/network.go:270"
           },
           {
             "role": "condition",
-            "line": "internal/bitdefender/network.go:231"
+            "line": "internal/bitdefender/network.go:277"
           },
           {
             "role": "input",
-            "line": "internal/bitdefender/network.go:237"
+            "line": "internal/bitdefender/network.go:283"
           },
           {
             "role": "input",
@@ -6978,11 +7006,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -6990,20 +7014,24 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
-          },
-          {
-            "role": "condition",
             "line": "internal/collector/normalized.go:507"
           },
           {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:514"
+          },
+          {
             "role": "assign",
-            "line": "internal/collector/normalized.go:508"
+            "line": "internal/collector/normalized.go:515"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:445",
-          "internal/collector/normalized.go:525"
+          "internal/collector/normalized.go:532"
         ]
       },
       "/patching/os_baseline_compliant_pct": {
@@ -7045,15 +7073,15 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:516"
+            "line": "internal/collector/normalized.go:523"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:553"
+            "line": "internal/collector/normalized.go:563"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:554"
+            "line": "internal/collector/normalized.go:564"
           }
         ],
         "gaps": [
@@ -7169,11 +7197,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -7181,56 +7205,60 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:537"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:543"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "condition",
             "line": "internal/collector/normalized.go:544"
           },
           {
+            "role": "input",
+            "line": "internal/collector/normalized.go:553"
+          },
+          {
             "role": "condition",
-            "line": "internal/collector/normalized.go:547"
+            "line": "internal/collector/normalized.go:554"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:557"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:548"
+            "line": "internal/collector/normalized.go:558"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:438",
-          "internal/collector/normalized.go:522"
+          "internal/collector/normalized.go:529"
         ]
       },
       "/protection/antimalware_installed_pct": {
@@ -7342,11 +7370,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -7354,56 +7378,60 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:537"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:543"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "condition",
             "line": "internal/collector/normalized.go:544"
           },
           {
+            "role": "input",
+            "line": "internal/collector/normalized.go:553"
+          },
+          {
             "role": "condition",
-            "line": "internal/collector/normalized.go:545"
+            "line": "internal/collector/normalized.go:554"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:555"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:546"
+            "line": "internal/collector/normalized.go:556"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:438",
-          "internal/collector/normalized.go:522"
+          "internal/collector/normalized.go:529"
         ]
       },
       "/protection/edr_healthy_pct": {
@@ -7520,11 +7548,7 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:491"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:493"
+            "line": "internal/collector/normalized.go:498"
           },
           {
             "role": "condition",
@@ -7532,56 +7556,60 @@
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:502"
+            "line": "internal/collector/normalized.go:507"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:503"
+            "line": "internal/collector/normalized.go:509"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:510"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:504"
+            "line": "internal/collector/normalized.go:511"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:505"
+            "line": "internal/collector/normalized.go:512"
           },
           {
             "role": "input",
-            "line": "internal/collector/normalized.go:506"
+            "line": "internal/collector/normalized.go:513"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:520"
+            "line": "internal/collector/normalized.go:527"
           },
           {
             "role": "condition",
-            "line": "internal/collector/normalized.go:521"
-          },
-          {
-            "role": "condition",
-            "line": "internal/collector/normalized.go:537"
-          },
-          {
-            "role": "input",
-            "line": "internal/collector/normalized.go:543"
+            "line": "internal/collector/normalized.go:528"
           },
           {
             "role": "condition",
             "line": "internal/collector/normalized.go:544"
           },
           {
+            "role": "input",
+            "line": "internal/collector/normalized.go:553"
+          },
+          {
             "role": "condition",
-            "line": "internal/collector/normalized.go:549"
+            "line": "internal/collector/normalized.go:554"
+          },
+          {
+            "role": "condition",
+            "line": "internal/collector/normalized.go:559"
           },
           {
             "role": "assign",
-            "line": "internal/collector/normalized.go:550"
+            "line": "internal/collector/normalized.go:560"
           }
         ],
         "gaps": [
           "internal/collector/normalized.go:438",
-          "internal/collector/normalized.go:522"
+          "internal/collector/normalized.go:529"
         ]
       },
       "/provider": {
@@ -7684,7 +7712,7 @@
           },
           {
             "role": "input",
-            "line": "internal/collector/handler.go:38"
+            "line": "internal/collector/handler.go:39"
           },
           {
             "role": "condition",
@@ -7706,17 +7734,17 @@
     }
   },
   "lines": {
-    "internal/bitdefender/network.go:213": "\titems, err := readPages[InventoryItem](ctx, c, method, \"inventory items\", func(page int) any {",
-    "internal/bitdefender/network.go:220": "\tif err != nil {",
-    "internal/bitdefender/network.go:224": "\tfor _, item := range items {",
-    "internal/bitdefender/network.go:231": "\t\tif d == nil || d.MachineType == nil {",
-    "internal/bitdefender/network.go:235": "\t\t\tID:                     item.ID,",
-    "internal/bitdefender/network.go:236": "\t\t\tName:                   item.Name,",
-    "internal/bitdefender/network.go:237": "\t\t\tIsManaged:              d.IsManaged,",
-    "internal/bitdefender/network.go:239": "\t\t\tOperatingSystemVersion: d.OperatingSystemVersion,",
-    "internal/bitdefender/network.go:240": "\t\t\tPolicy:                 d.Policy,",
-    "internal/bitdefender/network.go:241": "\t\t\tProductOutdated:        d.ProductOutdated,",
-    "internal/bitdefender/network.go:242": "\t\t\tLastSuccessfulScan:     d.LastSuccessfulScan,",
+    "internal/bitdefender/network.go:259": "\titems, err := readPages(ctx, c, method, \"inventory items\", func(page int) any {",
+    "internal/bitdefender/network.go:266": "\tif err != nil {",
+    "internal/bitdefender/network.go:270": "\tfor _, item := range items {",
+    "internal/bitdefender/network.go:277": "\t\tif d == nil || d.MachineType == nil {",
+    "internal/bitdefender/network.go:281": "\t\t\tID:                     item.ID,",
+    "internal/bitdefender/network.go:282": "\t\t\tName:                   item.Name,",
+    "internal/bitdefender/network.go:283": "\t\t\tIsManaged:              d.IsManaged,",
+    "internal/bitdefender/network.go:285": "\t\t\tOperatingSystemVersion: d.OperatingSystemVersion,",
+    "internal/bitdefender/network.go:286": "\t\t\tPolicy:                 d.Policy,",
+    "internal/bitdefender/network.go:287": "\t\t\tProductOutdated:        d.ProductOutdated,",
+    "internal/bitdefender/network.go:288": "\t\t\tLastSuccessfulScan:     d.LastSuccessfulScan,",
     "internal/collector/collector.go:113": "func (c *Collector) now() time.Time {",
     "internal/collector/collector.go:114": "\tif c.config.Now != nil {",
     "internal/collector/collector.go:115": "\t\treturn c.config.Now()",
@@ -7779,8 +7807,8 @@
     "internal/collector/diagnostics.go:42": "\t\tWarnings:         d.warnings,",
     "internal/collector/diagnostics.go:43": "\t}",
     "internal/collector/diagnostics.go:44": "}",
-    "internal/collector/handler.go:34": "\tcfg := ctx.Config()",
-    "internal/collector/handler.go:38": "\t\tParentGroupID: getString(cfg, \"parent_group_id\"),",
+    "internal/collector/handler.go:35": "\tcfg := ctx.Config()",
+    "internal/collector/handler.go:39": "\t\tParentGroupID: getString(cfg, \"parent_group_id\"),",
     "internal/collector/normalized.go:126": "\tpct := componentsdk.Percent(passing, evaluated, componentsdk.RoundDown)",
     "internal/collector/normalized.go:127": "\tif pct == nil {",
     "internal/collector/normalized.go:128": "\t\treturn Percentage{Read: true}",
@@ -7914,92 +7942,92 @@
     "internal/collector/normalized.go:458": "\t\tobserved := len(p.all)",
     "internal/collector/normalized.go:459": "\t\tn.Scope.ObservedDeviceCount = \u0026observed",
     "internal/collector/normalized.go:460": "\t\tn.Fleet.DeviceCount = \u0026total",
-    "internal/collector/normalized.go:461": "\t\tmanaged, unknown := 0, 0",
+    "internal/collector/normalized.go:461": "\t\tmanaged, unknown, noOS := 0, 0, 0",
     "internal/collector/normalized.go:462": "\t\tbyOS := map[string]int{}",
     "internal/collector/normalized.go:463": "\t\tfor _, e := range computers {",
     "internal/collector/normalized.go:464": "\t\t\tbyOS[osFamily(e.OperatingSystemVersion)]++",
-    "internal/collector/normalized.go:465": "\t\t\tswitch {",
-    "internal/collector/normalized.go:466": "\t\t\tcase e.IsManaged == nil:",
-    "internal/collector/normalized.go:467": "\t\t\t\tunknown++",
-    "internal/collector/normalized.go:468": "\t\t\tcase *e.IsManaged:",
-    "internal/collector/normalized.go:469": "\t\t\t\tmanaged++",
-    "internal/collector/normalized.go:472": "\t\tif unknown \u003e 0 {",
-    "internal/collector/normalized.go:476": "\t\t\tn.Fleet.ManagedDeviceCount = \u0026managed",
-    "internal/collector/normalized.go:478": "\t\tif total \u003e 0 {",
-    "internal/collector/normalized.go:479": "\t\t\tn.Fleet.DevicesByOS = byOS",
-    "internal/collector/normalized.go:483": "\tcoverage := map[string]*MetricCoverage{}",
-    "internal/collector/normalized.go:485": "\tfor _, m := range protectionMetrics {",
-    "internal/collector/normalized.go:486": "\t\tcoverage[m.control] = \u0026MetricCoverage{}",
-    "internal/collector/normalized.go:489": "\tunread := 0",
-    "internal/collector/normalized.go:490": "\tvar firstErr error",
-    "internal/collector/normalized.go:491": "\tfor _, e := range computers {",
-    "internal/collector/normalized.go:492": "\t\tr, _, err := readingOf(e, p.details)",
-    "internal/collector/normalized.go:493": "\t\tif err != nil {",
-    "internal/collector/normalized.go:494": "\t\t\tunread++",
-    "internal/collector/normalized.go:495": "\t\t\tif firstErr == nil {",
-    "internal/collector/normalized.go:496": "\t\t\t\tfirstErr = err",
-    "internal/collector/normalized.go:500": "\t\tfor _, m := range protectionMetrics {",
-    "internal/collector/normalized.go:502": "\t\t\tswitch r[m.control].state {",
-    "internal/collector/normalized.go:503": "\t\t\tcase statePass:",
-    "internal/collector/normalized.go:504": "\t\t\t\tcov.Passing++",
-    "internal/collector/normalized.go:505": "\t\t\tcase stateFail:",
-    "internal/collector/normalized.go:506": "\t\t\t\tcov.Failing++",
-    "internal/collector/normalized.go:507": "\t\t\tdefault:",
-    "internal/collector/normalized.go:508": "\t\t\t\tcov.Unknown++",
-    "internal/collector/normalized.go:516": "\tprotection := \u0026NormalizedProtection{}",
-    "internal/collector/normalized.go:517": "\tif audit {",
-    "internal/collector/normalized.go:518": "\t\tn.MetricCoverage = map[string]MetricCoverage{}",
-    "internal/collector/normalized.go:520": "\tfor _, m := range protectionMetrics {",
-    "internal/collector/normalized.go:521": "\t\tif unread \u003e 0 {",
-    "internal/collector/normalized.go:522": "\t\t\tc.rec.Partial(nloc(m.pointer), unread, firstErr)",
-    "internal/collector/normalized.go:523": "\t\t\tn.Availability = append(n.Availability, Availability{Path: m.path, Reason: reasonOf(firstErr)})",
-    "internal/collector/normalized.go:525": "\t\t\t\tc.rec.Partial(nloc(\"/metric_coverage/\"+m.path), unread, firstErr)",
-    "internal/collector/normalized.go:529": "\t\tcov := *coverage[m.control]",
-    "internal/collector/normalized.go:530": "\t\tif audit {",
-    "internal/collector/normalized.go:531": "\t\t\tn.MetricCoverage[m.path] = cov",
-    "internal/collector/normalized.go:537": "\t\tif u := unreported[m.control]; u.computers \u003e 0 {",
-    "internal/collector/normalized.go:538": "\t\t\terr := u.err(total)",
-    "internal/collector/normalized.go:540": "\t\t\tn.Availability = append(n.Availability, Availability{Path: m.path, Reason: reasonOf(err)})",
-    "internal/collector/normalized.go:543": "\t\tpct := percentOf(cov.Passing, cov.Passing+cov.Failing)",
-    "internal/collector/normalized.go:544": "\t\tswitch m.control {",
-    "internal/collector/normalized.go:545": "\t\tcase \"antimalware_installed\":",
-    "internal/collector/normalized.go:546": "\t\t\tprotection.AntimalwareInstalledPct = pct",
-    "internal/collector/normalized.go:547": "\t\tcase \"antimalware_healthy\":",
-    "internal/collector/normalized.go:548": "\t\t\tprotection.AntimalwareHealthyPct = pct",
-    "internal/collector/normalized.go:549": "\t\tcase \"edr_installed\":",
-    "internal/collector/normalized.go:550": "\t\t\tprotection.EDRInstalledPct = pct",
-    "internal/collector/normalized.go:553": "\tif protection.AntimalwareInstalledPct.Read || protection.AntimalwareHealthyPct.Read || protection.EDRInstalledPct.Read {",
-    "internal/collector/normalized.go:554": "\t\tn.Protection = protection",
-    "internal/collector/normalized.go:567": "\tu.computers++",
-    "internal/collector/normalized.go:580": "\tif p.listErr != nil {",
-    "internal/collector/normalized.go:581": "\t\tc.rec.NotCollected(nloc(\"/devices\"), p.listErr)",
-    "internal/collector/normalized.go:584": "\tsorted := append([]bitdefender.Endpoint(nil), computers...)",
-    "internal/collector/normalized.go:592": "\tif len(sorted) \u003e EndpointsCap {",
-    "internal/collector/normalized.go:594": "\t\tsorted = sorted[:EndpointsCap]",
-    "internal/collector/normalized.go:596": "\trows := make([]Device, 0, len(sorted))",
-    "internal/collector/normalized.go:597": "\tfor i, e := range sorted {",
-    "internal/collector/normalized.go:598": "\t\trow := Device{",
-    "internal/collector/normalized.go:599": "\t\t\tDeviceID:        e.ID,",
-    "internal/collector/normalized.go:600": "\t\t\tHostname:        e.Name,",
-    "internal/collector/normalized.go:601": "\t\t\tOSFamily:        osFamily(e.OperatingSystemVersion),",
-    "internal/collector/normalized.go:602": "\t\t\tOSName:          e.OperatingSystemVersion,",
-    "internal/collector/normalized.go:603": "\t\t\tManagementState: managementState(e),",
-    "internal/collector/normalized.go:604": "\t\t\tInScope:         true,",
-    "internal/collector/normalized.go:606": "\t\tr, detail, err := readingOf(e, p.details)",
-    "internal/collector/normalized.go:607": "\t\tif err != nil {",
-    "internal/collector/normalized.go:609": "\t\t\t\tc.rec.NotCollected(nloc(fmt.Sprintf(\"/devices/%d/%s\", i, field)), err)",
-    "internal/collector/normalized.go:611": "\t\t\trows = append(rows, row)",
-    "internal/collector/normalized.go:614": "\t\trow.Controls = map[string]DeviceControl{}",
-    "internal/collector/normalized.go:615": "\t\tfor _, m := range protectionMetrics {",
-    "internal/collector/normalized.go:616": "\t\t\trow.Controls[m.control] = DeviceControl{State: r[m.control].state}",
-    "internal/collector/normalized.go:618": "\t\tmodules := protectionModules(detail, r)",
-    "internal/collector/normalized.go:619": "\t\trow.ProtectionModules = \u0026modules",
-    "internal/collector/normalized.go:620": "\t\tif detail != nil \u0026\u0026 detail.LastSeen != \"\" {",
-    "internal/collector/normalized.go:621": "\t\t\tif seen, ok := lastSeenAt(detail.LastSeen); ok {",
-    "internal/collector/normalized.go:622": "\t\t\t\trow.LastSeenAt = seen",
-    "internal/collector/normalized.go:628": "\t\trows = append(rows, row)",
-    "internal/collector/normalized.go:630": "\tn.Devices = \u0026rows",
-    "internal/collector/normalized.go:633": "\t\tc.rec.Partial(nloc(\"/devices\"), 0, p.adErr)",
+    "internal/collector/normalized.go:468": "\t\t\tswitch {",
+    "internal/collector/normalized.go:469": "\t\t\tcase e.IsManaged == nil:",
+    "internal/collector/normalized.go:470": "\t\t\t\tunknown++",
+    "internal/collector/normalized.go:471": "\t\t\tcase *e.IsManaged:",
+    "internal/collector/normalized.go:472": "\t\t\t\tmanaged++",
+    "internal/collector/normalized.go:475": "\t\tif unknown \u003e 0 {",
+    "internal/collector/normalized.go:479": "\t\t\tn.Fleet.ManagedDeviceCount = \u0026managed",
+    "internal/collector/normalized.go:481": "\t\tif total \u003e 0 {",
+    "internal/collector/normalized.go:482": "\t\t\tn.Fleet.DevicesByOS = byOS",
+    "internal/collector/normalized.go:490": "\tcoverage := map[string]*MetricCoverage{}",
+    "internal/collector/normalized.go:492": "\tfor _, m := range protectionMetrics {",
+    "internal/collector/normalized.go:493": "\t\tcoverage[m.control] = \u0026MetricCoverage{}",
+    "internal/collector/normalized.go:496": "\tunread := 0",
+    "internal/collector/normalized.go:497": "\tvar firstErr error",
+    "internal/collector/normalized.go:498": "\tfor _, e := range computers {",
+    "internal/collector/normalized.go:499": "\t\tr, _, err := readingOf(e, p.details)",
+    "internal/collector/normalized.go:500": "\t\tif err != nil {",
+    "internal/collector/normalized.go:501": "\t\t\tunread++",
+    "internal/collector/normalized.go:502": "\t\t\tif firstErr == nil {",
+    "internal/collector/normalized.go:503": "\t\t\t\tfirstErr = err",
+    "internal/collector/normalized.go:507": "\t\tfor _, m := range protectionMetrics {",
+    "internal/collector/normalized.go:509": "\t\t\tswitch r[m.control].state {",
+    "internal/collector/normalized.go:510": "\t\t\tcase statePass:",
+    "internal/collector/normalized.go:511": "\t\t\t\tcov.Passing++",
+    "internal/collector/normalized.go:512": "\t\t\tcase stateFail:",
+    "internal/collector/normalized.go:513": "\t\t\t\tcov.Failing++",
+    "internal/collector/normalized.go:514": "\t\t\tdefault:",
+    "internal/collector/normalized.go:515": "\t\t\t\tcov.Unknown++",
+    "internal/collector/normalized.go:523": "\tprotection := \u0026NormalizedProtection{}",
+    "internal/collector/normalized.go:524": "\tif audit {",
+    "internal/collector/normalized.go:525": "\t\tn.MetricCoverage = map[string]MetricCoverage{}",
+    "internal/collector/normalized.go:527": "\tfor _, m := range protectionMetrics {",
+    "internal/collector/normalized.go:528": "\t\tif unread \u003e 0 {",
+    "internal/collector/normalized.go:529": "\t\t\tc.rec.Partial(nloc(m.pointer), unread, firstErr)",
+    "internal/collector/normalized.go:530": "\t\t\tn.Availability = append(n.Availability, Availability{Path: m.path, Reason: reasonOf(firstErr)})",
+    "internal/collector/normalized.go:532": "\t\t\t\tc.rec.Partial(nloc(\"/metric_coverage/\"+m.path), unread, firstErr)",
+    "internal/collector/normalized.go:536": "\t\tcov := *coverage[m.control]",
+    "internal/collector/normalized.go:537": "\t\tif audit {",
+    "internal/collector/normalized.go:538": "\t\t\tn.MetricCoverage[m.path] = cov",
+    "internal/collector/normalized.go:544": "\t\tif u := unreported[m.control]; u.computers \u003e 0 {",
+    "internal/collector/normalized.go:545": "\t\t\terr := u.err(total)",
+    "internal/collector/normalized.go:550": "\t\t\tn.Availability = append(n.Availability, Availability{Path: m.path, Reason: reasonOf(err)})",
+    "internal/collector/normalized.go:553": "\t\tpct := percentOf(cov.Passing, cov.Passing+cov.Failing)",
+    "internal/collector/normalized.go:554": "\t\tswitch m.control {",
+    "internal/collector/normalized.go:555": "\t\tcase \"antimalware_installed\":",
+    "internal/collector/normalized.go:556": "\t\t\tprotection.AntimalwareInstalledPct = pct",
+    "internal/collector/normalized.go:557": "\t\tcase \"antimalware_healthy\":",
+    "internal/collector/normalized.go:558": "\t\t\tprotection.AntimalwareHealthyPct = pct",
+    "internal/collector/normalized.go:559": "\t\tcase \"edr_installed\":",
+    "internal/collector/normalized.go:560": "\t\t\tprotection.EDRInstalledPct = pct",
+    "internal/collector/normalized.go:563": "\tif protection.AntimalwareInstalledPct.Read || protection.AntimalwareHealthyPct.Read || protection.EDRInstalledPct.Read {",
+    "internal/collector/normalized.go:564": "\t\tn.Protection = protection",
+    "internal/collector/normalized.go:577": "\tu.computers++",
+    "internal/collector/normalized.go:590": "\tif p.listErr != nil {",
+    "internal/collector/normalized.go:591": "\t\tc.rec.NotCollected(nloc(\"/devices\"), p.listErr)",
+    "internal/collector/normalized.go:594": "\tsorted := append([]bitdefender.Endpoint(nil), computers...)",
+    "internal/collector/normalized.go:602": "\tif len(sorted) \u003e EndpointsCap {",
+    "internal/collector/normalized.go:604": "\t\tsorted = sorted[:EndpointsCap]",
+    "internal/collector/normalized.go:606": "\trows := make([]Device, 0, len(sorted))",
+    "internal/collector/normalized.go:607": "\tfor i, e := range sorted {",
+    "internal/collector/normalized.go:608": "\t\trow := Device{",
+    "internal/collector/normalized.go:609": "\t\t\tDeviceID:        e.ID,",
+    "internal/collector/normalized.go:610": "\t\t\tHostname:        e.Name,",
+    "internal/collector/normalized.go:611": "\t\t\tOSFamily:        osFamily(e.OperatingSystemVersion),",
+    "internal/collector/normalized.go:612": "\t\t\tOSName:          e.OperatingSystemVersion,",
+    "internal/collector/normalized.go:613": "\t\t\tManagementState: managementState(e),",
+    "internal/collector/normalized.go:614": "\t\t\tInScope:         true,",
+    "internal/collector/normalized.go:616": "\t\tr, detail, err := readingOf(e, p.details)",
+    "internal/collector/normalized.go:617": "\t\tif err != nil {",
+    "internal/collector/normalized.go:619": "\t\t\t\tc.rec.NotCollected(nloc(fmt.Sprintf(\"/devices/%d/%s\", i, field)), err)",
+    "internal/collector/normalized.go:621": "\t\t\trows = append(rows, row)",
+    "internal/collector/normalized.go:624": "\t\trow.Controls = map[string]DeviceControl{}",
+    "internal/collector/normalized.go:625": "\t\tfor _, m := range protectionMetrics {",
+    "internal/collector/normalized.go:626": "\t\t\trow.Controls[m.control] = DeviceControl{State: r[m.control].state}",
+    "internal/collector/normalized.go:628": "\t\tmodules := protectionModules(detail, r)",
+    "internal/collector/normalized.go:629": "\t\trow.ProtectionModules = \u0026modules",
+    "internal/collector/normalized.go:631": "\t\tif detail != nil \u0026\u0026 detail.LastSeen != \"\" {",
+    "internal/collector/normalized.go:632": "\t\t\tif seen, ok := lastSeenAt(detail.LastSeen); ok {",
+    "internal/collector/normalized.go:633": "\t\t\t\trow.LastSeenAt = seen",
+    "internal/collector/normalized.go:639": "\t\trows = append(rows, row)",
+    "internal/collector/normalized.go:641": "\tn.Devices = \u0026rows",
+    "internal/collector/normalized.go:644": "\t\tc.rec.Partial(nloc(\"/devices\"), 0, p.adErr)",
     "internal/collector/surface_collectors.go:112": "\tp.details = map[string]detailRead{}",
     "internal/collector/surface_collectors.go:113": "\tvar todo []bitdefender.Endpoint",
     "internal/collector/surface_collectors.go:114": "\tfor _, e := range p.computers {",
@@ -8035,69 +8063,104 @@
     "internal/collector/surface_collectors.go:177": "\t\tfor _, f := range (signals{managed: row.Managed, policyApplied: row.PolicyApplied, productOutdated: row.ProductOutdated}).missing() {",
     "internal/collector/surface_collectors.go:205": "\tif p.listErr != nil {",
     "internal/collector/surface_collectors.go:206": "\t\tc.rec.NotCollected(at(\"/policies\"), p.listErr)",
-    "internal/collector/surface_collectors.go:213": "\treads := make([]policyRead, 0, len(p.computers))",
-    "internal/collector/surface_collectors.go:216": "\tfor _, e := range p.computers {",
-    "internal/collector/surface_collectors.go:217": "\t\tread := policyRead{row: EndpointPolicyRow{Computer: e.Name}}",
-    "internal/collector/surface_collectors.go:218": "\t\tif e.Policy != nil {",
-    "internal/collector/surface_collectors.go:219": "\t\t\tread.row.PolicyID = e.Policy.ID",
-    "internal/collector/surface_collectors.go:220": "\t\t\tread.row.PolicyName = e.Policy.Name",
-    "internal/collector/surface_collectors.go:221": "\t\t\tread.row.Applied = e.Policy.Applied",
-    "internal/collector/surface_collectors.go:223": "\t\tif e.IsManaged != nil \u0026\u0026 !*e.IsManaged {",
-    "internal/collector/surface_collectors.go:225": "\t\t\tread.row.ModulesEnabled = []string{}",
-    "internal/collector/surface_collectors.go:226": "\t\t\treads = append(reads, read)",
-    "internal/collector/surface_collectors.go:230": "\t\tswitch {",
-    "internal/collector/surface_collectors.go:231": "\t\tcase detail.err == nil:",
-    "internal/collector/surface_collectors.go:232": "\t\t\tread.row.ModulesEnabled = enabledModuleNames(detail.detail.Modules)",
-    "internal/collector/surface_collectors.go:240": "\t\treads = append(reads, read)",
-    "internal/collector/surface_collectors.go:244": "\trows := make([]EndpointPolicyRow, len(reads))",
-    "internal/collector/surface_collectors.go:245": "\tfor i, read := range reads {",
-    "internal/collector/surface_collectors.go:246": "\t\trows[i] = read.row",
-    "internal/collector/surface_collectors.go:248": "\t\t\tc.rec.NotCollected(at(fmt.Sprintf(\"/policies/per_endpoint/%d/modules_enabled\", i)), read.err)",
-    "internal/collector/surface_collectors.go:251": "\tp.posture.Policies = \u0026Policies{PerEndpoint: rows}",
-    "internal/collector/surface_collectors.go:253": "\t\tc.rec.Partial(at(\"/policies/per_endpoint\"), 0, p.adErr)",
-    "internal/collector/surface_collectors.go:262": "func enabledModuleNames(modules map[string]*bool) []string {",
-    "internal/collector/surface_collectors.go:263": "\tnames := make([]string, 0, len(modules))",
-    "internal/collector/surface_collectors.go:264": "\tfor name, enabled := range modules {",
-    "internal/collector/surface_collectors.go:265": "\t\tif enabled != nil \u0026\u0026 *enabled {",
-    "internal/collector/surface_collectors.go:266": "\t\t\tnames = append(names, name)",
-    "internal/collector/surface_collectors.go:267": "\t\t}",
-    "internal/collector/surface_collectors.go:268": "\t}",
-    "internal/collector/surface_collectors.go:269": "\tsort.Strings(names)",
-    "internal/collector/surface_collectors.go:270": "\treturn names",
-    "internal/collector/surface_collectors.go:271": "}",
-    "internal/collector/surface_collectors.go:277": "\titems, err := c.client.ListQuarantineItems(p.ctx)",
-    "internal/collector/surface_collectors.go:278": "\tif err != nil {",
-    "internal/collector/surface_collectors.go:279": "\t\tc.rec.NotCollected(at(\"/quarantine\"), err)",
-    "internal/collector/surface_collectors.go:284": "\tq := \u0026Quarantine{TotalCount: len(items)}",
-    "internal/collector/surface_collectors.go:285": "\tp.posture.Quarantine = q",
-    "internal/collector/surface_collectors.go:286": "\tif p.listErr != nil {",
-    "internal/collector/surface_collectors.go:288": "\t\tc.rec.NotCollected(at(\"/quarantine/per_computer\"), p.listErr)",
-    "internal/collector/surface_collectors.go:292": "\tnameByID := make(map[string]string, len(p.computers))",
-    "internal/collector/surface_collectors.go:293": "\tfor _, e := range p.computers {",
-    "internal/collector/surface_collectors.go:294": "\t\tnameByID[e.ID] = e.Name",
-    "internal/collector/surface_collectors.go:297": "\trows := make([]QuarantineRow, 0, len(items))",
-    "internal/collector/surface_collectors.go:298": "\tfor _, item := range items {",
-    "internal/collector/surface_collectors.go:299": "\t\tcomputer := nameByID[item.EndpointID]",
-    "internal/collector/surface_collectors.go:300": "\t\tif computer == \"\" {",
-    "internal/collector/surface_collectors.go:306": "\t\trow := QuarantineRow{",
-    "internal/collector/surface_collectors.go:307": "\t\t\tComputer:     computer,",
-    "internal/collector/surface_collectors.go:308": "\t\t\tThreatName:   item.ThreatName,",
-    "internal/collector/surface_collectors.go:309": "\t\t\tActionStatus: item.ActionStatus,",
-    "internal/collector/surface_collectors.go:310": "\t\t\tDate:         item.QuarantinedOn,",
-    "internal/collector/surface_collectors.go:312": "\t\tif item.Details != nil \u0026\u0026 item.Details.FilePath != \"\" { // LINT-ALLOW: read only to hash/truncate below, never stored or emitted raw",
-    "internal/collector/surface_collectors.go:313": "\t\t\trow.FileName = fileBaseName(item.Details.FilePath) // LINT-ALLOW: basename only, no directory component",
-    "internal/collector/surface_collectors.go:314": "\t\t\trow.FilePathHash = hashPath(item.Details.FilePath) // LINT-ALLOW: hashed, not the raw path",
-    "internal/collector/surface_collectors.go:316": "\t\trows = append(rows, row)",
-    "internal/collector/surface_collectors.go:319": "\tkept, dropped, truncated := Truncate(rows, QuarantineCap, func(a, b QuarantineRow) bool {",
-    "internal/collector/surface_collectors.go:325": "\tq.PerComputer = kept",
-    "internal/collector/surface_collectors.go:331": "\t\tc.rec.Partial(at(\"/quarantine/per_computer\"), 0, p.adErr)",
-    "internal/collector/surface_collectors.go:337": "func fileBaseName(p string) string {",
-    "internal/collector/surface_collectors.go:338": "\tnorm := strings.ReplaceAll(p, \"\\\\\", \"/\")",
-    "internal/collector/surface_collectors.go:339": "\treturn path.Base(norm)",
-    "internal/collector/surface_collectors.go:340": "}",
-    "internal/collector/surface_collectors.go:345": "func hashPath(p string) string {",
-    "internal/collector/surface_collectors.go:346": "\tsum := sha256.Sum256([]byte(p))",
-    "internal/collector/surface_collectors.go:347": "\treturn hex.EncodeToString(sum[:])",
-    "internal/collector/surface_collectors.go:348": "}"
-  }
+    "internal/collector/surface_collectors.go:216": "\treads := make([]policyRead, 0, len(p.computers))",
+    "internal/collector/surface_collectors.go:219": "\tfor _, e := range p.computers {",
+    "internal/collector/surface_collectors.go:220": "\t\tread := policyRead{row: EndpointPolicyRow{Computer: e.Name}}",
+    "internal/collector/surface_collectors.go:221": "\t\tif e.Policy != nil {",
+    "internal/collector/surface_collectors.go:222": "\t\t\tread.row.PolicyID = e.Policy.ID",
+    "internal/collector/surface_collectors.go:223": "\t\t\tread.row.PolicyName = e.Policy.Name",
+    "internal/collector/surface_collectors.go:224": "\t\t\tread.row.Applied = e.Policy.Applied",
+    "internal/collector/surface_collectors.go:227": "\t\tif e.IsManaged != nil \u0026\u0026 !*e.IsManaged {",
+    "internal/collector/surface_collectors.go:229": "\t\t\tread.row.ModulesEnabled = []string{}",
+    "internal/collector/surface_collectors.go:230": "\t\t\treads = append(reads, read)",
+    "internal/collector/surface_collectors.go:234": "\t\tswitch {",
+    "internal/collector/surface_collectors.go:235": "\t\tcase detail.err == nil:",
+    "internal/collector/surface_collectors.go:236": "\t\t\tread.row.ModulesEnabled = enabledModuleNames(detail.detail.Modules)",
+    "internal/collector/surface_collectors.go:244": "\t\treads = append(reads, read)",
+    "internal/collector/surface_collectors.go:248": "\trows := make([]EndpointPolicyRow, len(reads))",
+    "internal/collector/surface_collectors.go:249": "\tfor i, read := range reads {",
+    "internal/collector/surface_collectors.go:250": "\t\trows[i] = read.row",
+    "internal/collector/surface_collectors.go:252": "\t\t\tc.rec.NotCollected(at(fmt.Sprintf(\"/policies/per_endpoint/%d/modules_enabled\", i)), read.err)",
+    "internal/collector/surface_collectors.go:259": "\tp.posture.Policies = \u0026Policies{PerEndpoint: rows}",
+    "internal/collector/surface_collectors.go:261": "\t\tc.rec.Partial(at(\"/policies/per_endpoint\"), 0, p.adErr)",
+    "internal/collector/surface_collectors.go:270": "func enabledModuleNames(modules map[string]*bool) []string {",
+    "internal/collector/surface_collectors.go:271": "\tnames := make([]string, 0, len(modules))",
+    "internal/collector/surface_collectors.go:272": "\tfor name, enabled := range modules {",
+    "internal/collector/surface_collectors.go:273": "\t\tif enabled != nil \u0026\u0026 *enabled {",
+    "internal/collector/surface_collectors.go:274": "\t\t\tnames = append(names, name)",
+    "internal/collector/surface_collectors.go:275": "\t\t}",
+    "internal/collector/surface_collectors.go:276": "\t}",
+    "internal/collector/surface_collectors.go:277": "\tsort.Strings(names)",
+    "internal/collector/surface_collectors.go:278": "\treturn names",
+    "internal/collector/surface_collectors.go:279": "}",
+    "internal/collector/surface_collectors.go:285": "\titems, err := c.client.ListQuarantineItems(p.ctx)",
+    "internal/collector/surface_collectors.go:286": "\tif err != nil {",
+    "internal/collector/surface_collectors.go:287": "\t\tc.rec.NotCollected(at(\"/quarantine\"), err)",
+    "internal/collector/surface_collectors.go:292": "\tq := \u0026Quarantine{TotalCount: len(items)}",
+    "internal/collector/surface_collectors.go:293": "\tp.posture.Quarantine = q",
+    "internal/collector/surface_collectors.go:294": "\tif p.listErr != nil {",
+    "internal/collector/surface_collectors.go:296": "\t\tc.rec.NotCollected(at(\"/quarantine/per_computer\"), p.listErr)",
+    "internal/collector/surface_collectors.go:300": "\tnameByID := make(map[string]string, len(p.computers))",
+    "internal/collector/surface_collectors.go:301": "\tfor _, e := range p.computers {",
+    "internal/collector/surface_collectors.go:302": "\t\tnameByID[e.ID] = e.Name",
+    "internal/collector/surface_collectors.go:305": "\trows := make([]QuarantineRow, 0, len(items))",
+    "internal/collector/surface_collectors.go:307": "\tfor _, item := range items {",
+    "internal/collector/surface_collectors.go:308": "\t\tif item.EndpointID == \"\" {",
+    "internal/collector/surface_collectors.go:312": "\t\tcomputer, inScope := nameByID[item.EndpointID]",
+    "internal/collector/surface_collectors.go:313": "\t\tif !inScope {",
+    "internal/collector/surface_collectors.go:319": "\t\trow := QuarantineRow{",
+    "internal/collector/surface_collectors.go:320": "\t\t\tComputer:     computer,",
+    "internal/collector/surface_collectors.go:321": "\t\t\tThreatName:   item.ThreatName,",
+    "internal/collector/surface_collectors.go:322": "\t\t\tActionStatus: item.ActionStatus,",
+    "internal/collector/surface_collectors.go:323": "\t\t\tDate:         item.QuarantinedOn,",
+    "internal/collector/surface_collectors.go:325": "\t\tif item.Details != nil \u0026\u0026 item.Details.FilePath != \"\" { // LINT-ALLOW: read only to hash/truncate below, never stored or emitted raw",
+    "internal/collector/surface_collectors.go:326": "\t\t\trow.FileName = fileBaseName(item.Details.FilePath) // LINT-ALLOW: basename only, no directory component",
+    "internal/collector/surface_collectors.go:327": "\t\t\trow.FilePathHash = hashPath(item.Details.FilePath) // LINT-ALLOW: hashed, not the raw path",
+    "internal/collector/surface_collectors.go:329": "\t\trows = append(rows, row)",
+    "internal/collector/surface_collectors.go:332": "\tkept, dropped, truncated := Truncate(rows, QuarantineCap, func(a, b QuarantineRow) bool {",
+    "internal/collector/surface_collectors.go:338": "\tq.PerComputer = kept",
+    "internal/collector/surface_collectors.go:354": "\t\tc.rec.Partial(at(\"/quarantine/per_computer\"), 0, p.adErr)",
+    "internal/collector/surface_collectors.go:360": "func fileBaseName(p string) string {",
+    "internal/collector/surface_collectors.go:361": "\tnorm := strings.ReplaceAll(p, \"\\\\\", \"/\")",
+    "internal/collector/surface_collectors.go:362": "\treturn path.Base(norm)",
+    "internal/collector/surface_collectors.go:363": "}",
+    "internal/collector/surface_collectors.go:368": "func hashPath(p string) string {",
+    "internal/collector/surface_collectors.go:369": "\tsum := sha256.Sum256([]byte(p))",
+    "internal/collector/surface_collectors.go:370": "\treturn hex.EncodeToString(sum[:])",
+    "internal/collector/surface_collectors.go:371": "}"
+  },
+  "suites": [
+    {
+      "name": "bitdefender",
+      "operations": [
+        "bitdefender.general.getApiKeyDetails",
+        "bitdefender.network.getEndpointsList",
+        "bitdefender.network.getManagedEndpointDetails",
+        "bitdefender.network.getNetworkInventoryItems",
+        "bitdefender.quarantine.computers.getQuarantineItemsList"
+      ],
+      "scenarios": 16,
+      "recordings": 0,
+      "waivers": [
+        {
+          "check": "ignore",
+          "subject": "artifacts/bitdefender.details.json /diagnostics",
+          "reason": "The diagnostics and the availability list repeat the run's gaps in text, so a fault changes them as it should.",
+          "expires": "2027-12-10"
+        },
+        {
+          "check": "ignore",
+          "subject": "artifacts/bitdefender.endpoint-posture.json /availability",
+          "reason": "The diagnostics and the availability list repeat the run's gaps in text, so a fault changes them as it should.",
+          "expires": "2027-12-10"
+        },
+        {
+          "check": "recording",
+          "subject": "bitdefender",
+          "reason": "epack-collector-sandboxes has no GravityZone sandbox yet, so no test account's answers have been recorded.",
+          "expires": "2027-12-10"
+        }
+      ]
+    }
+  ]
 }

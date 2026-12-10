@@ -41,6 +41,23 @@ type Endpoint struct {
 	LastSuccessfulScan     *EndpointLastScan `json:"lastSuccessfulScan,omitempty"`
 }
 
+// endpointRow is a getEndpointsList row as it arrives, before ListEndpoints
+// checks that it names the endpoint and its machine type.
+type endpointRow struct {
+	Endpoint
+	MachineType *int `json:"machineType"`
+}
+
+func checkEndpointRow(row endpointRow) string {
+	switch {
+	case row.ID == "":
+		return "lists an endpoint with no id"
+	case row.MachineType == nil:
+		return "lists an endpoint with no machineType"
+	}
+	return ""
+}
+
 type endpointsListParams struct {
 	ParentID string               `json:"parentId,omitempty"`
 	Page     int                  `json:"page"`
@@ -76,10 +93,10 @@ const EndpointFetchCap = 50000
 // readPages calls method on the Network API's version 1.1 page by page, from
 // page 1, until GravityZone reports no more records. params builds each
 // page's params. A page without hasMoreRecords fails the read, since it does
-// not say whether more pages follow. A list longer than EndpointFetchCap
-// fails the read rather than be counted in part. what names the list's items
-// in that error.
-func readPages[T any](ctx context.Context, c *Client, method, what string, params func(page int) any) ([]T, error) {
+// not say whether more pages follow, and so does an item check names a
+// problem with. A list longer than EndpointFetchCap fails the read rather
+// than be counted in part. what names the list's items in that error.
+func readPages[T any](ctx context.Context, c *Client, method, what string, params func(page int) any, check func(T) string) ([]T, error) {
 	all := []T{}
 	for page := 1; ; page++ {
 		var res pagedResult[T]
@@ -91,6 +108,11 @@ func readPages[T any](ctx context.Context, c *Client, method, what string, param
 		}
 		if res.HasMoreRecords == nil {
 			return nil, invalidResponse(method, "has no hasMoreRecords")
+		}
+		for _, item := range *res.Items {
+			if problem := check(item); problem != "" {
+				return nil, invalidResponse(method, problem)
+			}
 		}
 		all = append(all, *res.Items...)
 		if !*res.HasMoreRecords || len(*res.Items) == 0 {
@@ -113,12 +135,21 @@ func readPages[T any](ctx context.Context, c *Client, method, what string, param
 // with getNetworkInventoryItems, which ListInventoryEndpoints calls. Requires
 // the Network API.
 func (c *Client) ListEndpoints(ctx context.Context, parentID string, scanLogs bool) ([]Endpoint, error) {
-	return readPages[Endpoint](ctx, c, "getEndpointsList", "endpoints", func(page int) any {
+	rows, err := readPages(ctx, c, "getEndpointsList", "endpoints", func(page int) any {
 		params := endpointsListParams{ParentID: parentID, Page: page, PerPage: 100}
 		params.Filters.Depth.AllItemsRecursively = true
 		params.Options = endpointsListOptions{ReturnProductOutdated: true, IncludeScanLogs: scanLogs}
 		return params
-	})
+	}, checkEndpointRow)
+	if err != nil {
+		return nil, err
+	}
+	out := make([]Endpoint, len(rows))
+	for i, row := range rows {
+		out[i] = row.Endpoint
+		out[i].MachineType = *row.MachineType
+	}
+	return out, nil
 }
 
 // Network inventory item types, from getNetworkInventoryItems. Types 5 to 7
@@ -141,8 +172,23 @@ const ActiveDirectoryFolder = "Active Directory"
 type InventoryItem struct {
 	ID      string            `json:"id"`
 	Name    string            `json:"name"`
-	Type    int               `json:"type"`
+	Type    *int              `json:"type"`
 	Details *InventoryDetails `json:"details,omitempty"`
+}
+
+// checkInventoryItem names what an inventory item lacks that the collector
+// needs to tell a folder from an endpoint, or the Active Directory folder
+// from another.
+func checkInventoryItem(item InventoryItem) string {
+	switch {
+	case item.ID == "":
+		return "lists an item with no id"
+	case item.Name == "":
+		return "lists an item with no name"
+	case item.Type == nil:
+		return "lists an item with no type"
+	}
+	return ""
 }
 
 // InventoryDetails is the details object of an endpoint item. Its fields
@@ -184,17 +230,17 @@ type inventoryOptions struct {
 // folders and groups with exactly that name are kept. Requires the Network
 // API.
 func (c *Client) FindActiveDirectoryFolders(ctx context.Context) ([]string, error) {
-	items, err := readPages[InventoryItem](ctx, c, "getNetworkInventoryItems", "inventory items", func(page int) any {
+	items, err := readPages(ctx, c, "getNetworkInventoryItems", "inventory items", func(page int) any {
 		return inventoryParams{Page: page, PerPage: 100, Filters: inventoryFilters{Details: &detailsFilter{Name: ActiveDirectoryFolder}}}
-	})
+	}, checkInventoryItem)
 	if err != nil {
 		return nil, err
 	}
 	var ids []string
 	for _, item := range items {
-		switch item.Type {
+		switch *item.Type {
 		case inventoryRootContainer, inventoryCompanyFolder, inventoryGroup:
-			if item.Name == ActiveDirectoryFolder && item.ID != "" {
+			if item.Name == ActiveDirectoryFolder {
 				ids = append(ids, item.ID)
 			}
 		}
@@ -210,19 +256,19 @@ func (c *Client) FindActiveDirectoryFolders(ctx context.Context) ([]string, erro
 // instances are skipped. Requires the Network API.
 func (c *Client) ListInventoryEndpoints(ctx context.Context, parentID string, scanLogs bool) ([]Endpoint, error) {
 	const method = "getNetworkInventoryItems"
-	items, err := readPages[InventoryItem](ctx, c, method, "inventory items", func(page int) any {
+	items, err := readPages(ctx, c, method, "inventory items", func(page int) any {
 		return inventoryParams{
 			ParentID: parentID, Page: page, PerPage: 100,
 			Filters: inventoryFilters{Depth: &depthFilter{AllItemsRecursively: true}},
 			Options: &inventoryOptions{Endpoints: endpointsListOptions{ReturnProductOutdated: true, IncludeScanLogs: scanLogs}},
 		}
-	})
+	}, checkInventoryItem)
 	if err != nil {
 		return nil, err
 	}
 	var out []Endpoint
 	for _, item := range items {
-		switch item.Type {
+		switch *item.Type {
 		case inventoryComputer, inventoryVirtualMachine, inventoryEC2Instance:
 		default:
 			continue

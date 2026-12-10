@@ -360,7 +360,7 @@ func TestCollect_DeniedDetailCallsLeaveModulesOut(t *testing.T) {
 // enforces no modules.
 func TestCollect_UnmanagedComputer(t *testing.T) {
 	mock := richMock()
-	mock.endpoints = append(mock.endpoints, bitdefender.Endpoint{ID: "ep-5", Name: "dave-desktop", MachineType: bitdefender.MachineTypeComputer, IsManaged: boolPtr(false)})
+	mock.endpoints = append(mock.endpoints, bitdefender.Endpoint{ID: "ep-5", Name: "dave-desktop", MachineType: bitdefender.MachineTypeComputer, IsManaged: boolPtr(false), OperatingSystemVersion: "Windows 10 Pro"})
 	p, rec := collectWith(t, mock, componentsdk.LevelInternal)
 
 	if got := *p.Compliance.NonCompliantCount; got != 2 {

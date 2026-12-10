@@ -458,10 +458,13 @@ func (c *Collector) applyFleet(p *collectionPass, n *Normalized, computers []bit
 		observed := len(p.all)
 		n.Scope.ObservedDeviceCount = &observed
 		n.Fleet.DeviceCount = &total
-		managed, unknown := 0, 0
+		managed, unknown, noOS := 0, 0, 0
 		byOS := map[string]int{}
 		for _, e := range computers {
 			byOS[osFamily(e.OperatingSystemVersion)]++
+			if strings.TrimSpace(e.OperatingSystemVersion) == "" {
+				noOS++
+			}
 			switch {
 			case e.IsManaged == nil:
 				unknown++
@@ -477,6 +480,10 @@ func (c *Collector) applyFleet(p *collectionPass, n *Normalized, computers []bit
 		}
 		if total > 0 {
 			n.Fleet.DevicesByOS = byOS
+		}
+		if noOS > 0 {
+			c.rec.Partial(nloc("/fleet/devices_by_os"), noOS, componentsdk.CodeError(componentsdk.CodeInvalidResponse,
+				fmt.Errorf("operatingSystemVersion is missing for %d of %d computers in the endpoint lists, which count as unknown", noOS, total)))
 		}
 	}
 
@@ -537,6 +544,9 @@ func (c *Collector) applyFleet(p *collectionPass, n *Normalized, computers []bit
 		if u := unreported[m.control]; u.computers > 0 {
 			err := u.err(total)
 			c.rec.Partial(nloc(m.pointer), u.computers, err)
+			if audit {
+				c.rec.Partial(nloc("/metric_coverage/"+m.path), u.computers, err)
+			}
 			n.Availability = append(n.Availability, Availability{Path: m.path, Reason: reasonOf(err)})
 			continue
 		}
@@ -617,6 +627,7 @@ func (c *Collector) applyDevices(p *collectionPass, n *Normalized, computers []b
 		}
 		modules := protectionModules(detail, r)
 		row.ProtectionModules = &modules
+		c.recordUnreadModules(i, detail, r, modules)
 		if detail != nil && detail.LastSeen != "" {
 			if seen, ok := lastSeenAt(detail.LastSeen); ok {
 				row.LastSeenAt = seen
@@ -634,6 +645,35 @@ func (c *Collector) applyDevices(p *collectionPass, n *Normalized, computers []b
 	case dropped > 0:
 		c.rec.Partial(nloc("/devices"), dropped, componentsdk.CodeError(componentsdk.CodeTooLarge,
 			fmt.Errorf("devices: kept the first %d rows and left out %d", EndpointsCap, dropped)))
+	}
+}
+
+// recordUnreadModules records a gap for each module value GravityZone sent
+// as null, which leaves the module out of the row, and for the antimalware
+// module's health when a value it needs was left out.
+func (c *Collector) recordUnreadModules(device int, detail *bitdefender.EndpointDetail, r reading, modules []ProtectionModule) {
+	if detail == nil {
+		return
+	}
+	var null []string
+	for _, name := range []string{"antimalware", "edrSensor", "firewall", "deviceControl"} {
+		if on, listed := detail.Modules[name]; listed && on == nil {
+			null = append(null, name)
+		}
+	}
+	if len(null) > 0 {
+		c.rec.Partial(nloc(fmt.Sprintf("/devices/%d/protection_modules", device)), len(null), componentsdk.CodeError(componentsdk.CodeInvalidResponse,
+			fmt.Errorf("getManagedEndpointDetails sent modules.%s as null", strings.Join(null, " and modules."))))
+	}
+	healthy := r["antimalware_healthy"]
+	if healthy.state != stateUnknown || healthy.unread == "" {
+		return
+	}
+	for j, m := range modules {
+		if m.Kind == "antimalware" {
+			c.rec.NotCollected(nloc(fmt.Sprintf("/devices/%d/protection_modules/%d/healthy", device, j)), componentsdk.CodeError(componentsdk.CodeInvalidResponse,
+				fmt.Errorf("getManagedEndpointDetails gave no %s for the computer", healthy.unread)))
+		}
 	}
 }
 

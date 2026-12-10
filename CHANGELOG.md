@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## v0.2.3
+
+- The collector is built on epack v0.14.1 and Go 1.27.4. The test suite declares the checks it softens as waivers with a reason and an expiry date, including that no sandbox recording exists yet, and `make check` runs what CI runs.
+- Each release attaches `epack-collector-bitdefender.manifest.json`, which the binary prints with `--describe`: every field the collector can write, with its label, summary, kind, topic and level, the vendor page that explains it where one does, and for each level the question it answers and the access it needs, from `docs/schema/levels.json`. The schema now gives every number and true-or-false value a kind and a topic, and most other fields too, with `context` for identifiers, timestamps and notes on the collection that no reviewer judges.
+- An endpoint list row with no `id` or `machineType`, or an inventory item with no `id`, `name` or `type`, fails the read with `invalid_response`, since the collector cannot tell which computer the row is. So does a page of `getQuarantineItemsList` without `pagesCount`.
+- Gaps now cover each value the collector left out or counted as unknown. A computer with no `operatingSystemVersion` counts under `unknown` in `fleet.devices_by_os`, with a `partial` gap. A policy with no `applied`, and a quarantined item with no `actionStatus`, leave that value out with a gap. A quarantined item with no `endpointId` is left out of `quarantine.per_computer` with a `partial` gap. A module sent as null is left out of a device's `protection_modules`, and the antimalware module's `healthy` is left out when the license or signature state is missing, each with a gap. When a protection percentage is left out because a value was missing, its `metric_coverage` entry gets the same `partial` gap.
+
 ## v0.2.2
 
 - The collector is built on epack v0.12.2.
