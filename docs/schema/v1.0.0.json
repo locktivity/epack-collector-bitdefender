@@ -13,7 +13,9 @@
       "enum": ["trust", "audit", "internal"],
       "description": "Collection level this artifact was produced at. Levels are cumulative: audit is a superset of trust, internal of audit.",
       "x-epack-label": "Collection level",
-      "x-epack-summary": "The detail level this artifact was collected at. It is trust, audit, or internal."
+      "x-epack-summary": "The detail level this artifact was collected at. It is trust, audit, or internal.",
+      "x-epack-kind": "enum",
+      "x-epack-topic": "context"
     },
     "scope": {
       "type": "object",
@@ -30,9 +32,13 @@
           "description": "Endpoints GravityZone reports with machineType 1 (a physical or virtual computer), with or without the GravityZone agent, under parent_group_id or the whole company. It includes the computers in the Active Directory folder, each endpoint ID once",
           "x-epack-label": "Computers in scope",
           "x-epack-summary": "Physical and virtual computers in the company or the configured group, including those synced from Active Directory. It includes computers without the GravityZone agent.",
-          "x-epack-method": "Lists every endpoint in the company or the configured group and the groups below it, adds the endpoints in the Active Directory folder, and counts the distinct endpoint IDs with machineType 1."
+          "x-epack-method": "Lists every endpoint in the company or the configured group and the groups below it, adds the endpoints in the Active Directory folder, and counts the distinct endpoint IDs with machineType 1.",
+          "x-epack-kind": "count",
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
         }
-      }
+      },
+      "x-epack-topic": "vulnerability_management"
     },
     "compliance": {
       "type": "object",
@@ -52,7 +58,10 @@
           "x-epack-label": "Compliance percentage",
           "x-epack-summary": "Share of computers in scope that are compliant. A computer counts when its GravityZone agent is up to date and its assigned policy is applied.",
           "x-epack-goal": "higher",
-          "x-epack-method": "Divides the compliant count by the computers in scope, as a percentage rounded to two decimal places."
+          "x-epack-method": "Divides the compliant count by the computers in scope, as a percentage rounded to two decimal places.",
+          "x-epack-kind": "percent",
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
         },
         "compliant_count": {
           "type": ["integer", "null"],
@@ -61,7 +70,10 @@
           "description": "Computers in scope that are compliant",
           "x-epack-label": "Compliant count",
           "x-epack-summary": "Computers in scope that are compliant. A computer counts when its GravityZone agent is up to date and its assigned policy is applied.",
-          "x-epack-method": "Counts the computers whose endpoint list row has isManaged and policy.applied true and productOutdated false."
+          "x-epack-method": "Counts the computers whose endpoint list row has isManaged and policy.applied true and productOutdated false.",
+          "x-epack-kind": "count",
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
         },
         "non_compliant_count": {
           "type": ["integer", "null"],
@@ -71,9 +83,13 @@
           "x-epack-label": "Non-compliant count",
           "x-epack-summary": "Computers in scope that are not compliant. This includes computers without the GravityZone agent.",
           "x-epack-goal": "lower",
-          "x-epack-method": "Subtracts the compliant count from the computers in scope."
+          "x-epack-method": "Subtracts the compliant count from the computers in scope.",
+          "x-epack-kind": "count",
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
         }
-      }
+      },
+      "x-epack-topic": "vulnerability_management"
     },
     "endpoints": {
       "type": "object",
@@ -94,20 +110,24 @@
             "required": ["name", "compliant"],
             "additionalProperties": false,
             "properties": {
-              "name": {"type": "string", "description": "Endpoint name", "x-epack-label": "Name", "x-epack-summary": "Computer name."},
-              "operating_system": {"type": "string", "description": "Operating system version", "x-epack-label": "OS", "x-epack-summary": "Operating system version."},
-              "managed": {"type": "boolean", "description": "True when the computer has the GravityZone agent (isManaged)", "x-epack-label": "GravityZone agent", "x-epack-summary": "Whether the computer has the GravityZone agent installed.", "x-epack-goal": true},
-              "compliant": {"type": ["boolean", "null"], "description": "Whether the computer is compliant; null when GravityZone left out a field the answer needs", "x-epack-label": "Compliant", "x-epack-summary": "Whether the computer's GravityZone agent is up to date and its assigned policy is applied. It is null when the endpoint list is missing one of these values.", "x-epack-goal": true},
-              "policy_applied": {"type": "boolean", "description": "True when the assigned policy has reached the computer (policy.applied). Absent when GravityZone reports no policy, as for a computer without the agent.", "x-epack-label": "Policy applied", "x-epack-summary": "Whether the assigned security policy has reached the computer.", "x-epack-goal": true},
-              "product_outdated": {"type": "boolean", "description": "True when the agent is missing one or more updates (productOutdated). Absent when GravityZone does not report it, as for a computer without the agent.", "x-epack-label": "Product outdated", "x-epack-summary": "Whether the GravityZone agent is missing one or more updates.", "x-epack-goal": false},
-              "last_scan_name": {"type": "string", "x-epack-level": "internal", "description": "Name of the last successful scan", "x-epack-label": "Last scan", "x-epack-summary": "Name of the computer's last successful scan."},
-              "last_scan_date": {"type": "string", "x-epack-level": "internal", "description": "Date of the last successful scan", "x-epack-label": "Last scan date", "x-epack-summary": "When the computer's last successful scan ran."}
+              "name": {"type": "string", "description": "Endpoint name", "x-epack-label": "Name", "x-epack-summary": "Computer name.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"},
+              "operating_system": {"type": "string", "description": "Operating system version", "x-epack-label": "OS", "x-epack-summary": "Operating system version.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"},
+              "managed": {"type": "boolean", "description": "True when the computer has the GravityZone agent (isManaged)", "x-epack-label": "GravityZone agent", "x-epack-summary": "Whether the computer has the GravityZone agent installed.", "x-epack-goal": true, "x-epack-kind": "status"},
+              "compliant": {"type": ["boolean", "null"], "description": "Whether the computer is compliant; null when GravityZone left out a field the answer needs", "x-epack-label": "Compliant", "x-epack-summary": "Whether the computer's GravityZone agent is up to date and its assigned policy is applied. It is null when the endpoint list is missing one of these values.", "x-epack-goal": true, "x-epack-kind": "status", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html", "x-epack-on": "Yes", "x-epack-off": "No"},
+              "policy_applied": {"type": "boolean", "description": "True when the assigned policy has reached the computer (policy.applied). Absent when GravityZone reports no policy, as for a computer without the agent.", "x-epack-label": "Policy applied", "x-epack-summary": "Whether the assigned security policy has reached the computer.", "x-epack-goal": true, "x-epack-kind": "status", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html", "x-epack-on": "Applied", "x-epack-off": "Pending"},
+              "product_outdated": {"type": "boolean", "description": "True when the agent is missing one or more updates (productOutdated). Absent when GravityZone does not report it, as for a computer without the agent.", "x-epack-label": "Product outdated", "x-epack-summary": "Whether the GravityZone agent is missing one or more updates.", "x-epack-goal": false, "x-epack-kind": "status", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html", "x-epack-on": "Outdated", "x-epack-off": "Current"},
+              "last_scan_name": {"type": "string", "x-epack-level": "internal", "description": "Name of the last successful scan", "x-epack-label": "Last scan", "x-epack-summary": "Name of the computer's last successful scan.", "x-epack-kind": "identifier"},
+              "last_scan_date": {"type": "string", "x-epack-level": "internal", "description": "Date of the last successful scan", "x-epack-label": "Last scan date", "x-epack-summary": "When the computer's last successful scan ran.", "x-epack-kind": "identifier"}
             }
-          }
+          },
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
         },
-        "truncated": {"type": "boolean", "description": "True when rows past the 20,000 cap were dropped", "x-epack-label": "Rows cut short", "x-epack-summary": "Whether computers past the 20,000-row cap were left out of the rows. The counts still cover every computer."},
-        "truncated_dropped": {"type": "integer", "minimum": 0, "description": "Rows dropped by the cap", "x-epack-label": "Rows left out", "x-epack-summary": "Computers left out of the rows by the 20,000-row cap."}
-      }
+        "truncated": {"type": "boolean", "description": "True when rows past the 20,000 cap were dropped", "x-epack-label": "Rows cut short", "x-epack-summary": "Whether computers past the 20,000-row cap were left out of the rows. The counts still cover every computer.", "x-epack-kind": "status"},
+        "truncated_dropped": {"type": "integer", "minimum": 0, "description": "Rows dropped by the cap", "x-epack-label": "Rows left out", "x-epack-summary": "Computers left out of the rows by the 20,000-row cap.", "x-epack-kind": "count"}
+      },
+      "x-epack-topic": "vulnerability_management",
+      "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
     },
     "quarantine": {
       "type": "object",
@@ -123,7 +143,10 @@
           "minimum": 0,
           "description": "Quarantined items across the whole company and every machine type, including items on endpoints outside the run's scope",
           "x-epack-label": "Total quarantine items",
-          "x-epack-summary": "Quarantined items across the whole company and every machine type. This includes endpoints outside the configured group."
+          "x-epack-summary": "Quarantined items across the whole company and every machine type. This includes endpoints outside the configured group.",
+          "x-epack-kind": "count",
+          "x-epack-topic": "vulnerability_management",
+          "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-119794-getquarantineitemslist.html"
         },
         "per_computer": {
           "type": ["array", "null"],
@@ -135,18 +158,20 @@
             "required": ["computer", "threat_name"],
             "additionalProperties": false,
             "properties": {
-              "computer": {"type": "string", "description": "Name of the computer the item was quarantined on", "x-epack-label": "Computer", "x-epack-summary": "Name of the computer the item was quarantined on."},
-              "threat_name": {"type": "string", "x-epack-label": "Threat name", "x-epack-summary": "Name of the detected threat."},
-              "action_status": {"type": "integer", "description": "GravityZone's raw action status code", "x-epack-label": "Action status code", "x-epack-summary": "GravityZone's raw action status code for the item. Each code's meaning is in Bitdefender's API reference."},
-              "date": {"type": "string", "description": "When the item was quarantined (quarantinedOn)", "x-epack-label": "Quarantined at", "x-epack-summary": "When the item was quarantined."},
-              "file_name": {"type": "string", "description": "Base name of the quarantined file", "x-epack-label": "File name", "x-epack-summary": "Base name of the quarantined file, without its directory."},
-              "file_path_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the quarantined file's full path, which is never emitted", "x-epack-label": "File path hash", "x-epack-summary": "SHA-256 of the quarantined file's full path. The path itself is never written."}
+              "computer": {"type": "string", "description": "Name of the computer the item was quarantined on", "x-epack-label": "Computer", "x-epack-summary": "Name of the computer the item was quarantined on.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-119794-getquarantineitemslist.html"},
+              "threat_name": {"type": "string", "x-epack-label": "Threat name", "x-epack-summary": "Name of the detected threat.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-119794-getquarantineitemslist.html"},
+              "action_status": {"type": "integer", "description": "GravityZone's raw action status code", "x-epack-label": "Action status code", "x-epack-summary": "GravityZone's raw action status code for the item. Each code's meaning is in Bitdefender's API reference.", "x-epack-kind": "enum"},
+              "date": {"type": "string", "description": "When the item was quarantined (quarantinedOn)", "x-epack-label": "Quarantined at", "x-epack-summary": "When the item was quarantined.", "x-epack-kind": "identifier"},
+              "file_name": {"type": "string", "description": "Base name of the quarantined file", "x-epack-label": "File name", "x-epack-summary": "Base name of the quarantined file, without its directory.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-119794-getquarantineitemslist.html"},
+              "file_path_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the quarantined file's full path, which is never emitted", "x-epack-label": "File path hash", "x-epack-summary": "SHA-256 of the quarantined file's full path. The path itself is never written.", "x-epack-kind": "identifier"}
             }
           }
         },
-        "truncated": {"type": "boolean", "description": "True when rows past the 20,000 cap were dropped", "x-epack-label": "Rows cut short", "x-epack-summary": "Whether items past the 20,000-row cap were left out of the rows."},
-        "truncated_dropped": {"type": "integer", "minimum": 0, "description": "Rows dropped by the cap", "x-epack-label": "Rows left out", "x-epack-summary": "Quarantined items left out of the rows by the 20,000-row cap."}
-      }
+        "truncated": {"type": "boolean", "description": "True when rows past the 20,000 cap were dropped", "x-epack-label": "Rows cut short", "x-epack-summary": "Whether items past the 20,000-row cap were left out of the rows.", "x-epack-kind": "status"},
+        "truncated_dropped": {"type": "integer", "minimum": 0, "description": "Rows dropped by the cap", "x-epack-label": "Rows left out", "x-epack-summary": "Quarantined items left out of the rows by the 20,000-row cap.", "x-epack-kind": "count"}
+      },
+      "x-epack-topic": "vulnerability_management",
+      "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-119794-getquarantineitemslist.html"
     },
     "policies": {
       "type": "object",
@@ -167,21 +192,25 @@
             "required": ["computer", "modules_enabled"],
             "additionalProperties": false,
             "properties": {
-              "computer": {"type": "string", "x-epack-label": "Computer", "x-epack-summary": "Computer name."},
-              "policy_id": {"type": "string", "x-epack-label": "Policy ID", "x-epack-summary": "ID of the assigned GravityZone policy."},
-              "policy_name": {"type": "string", "x-epack-label": "Policy name", "x-epack-summary": "Name of the assigned GravityZone security policy."},
-              "applied": {"type": "boolean", "description": "True when the assigned policy has reached the computer", "x-epack-label": "Applied", "x-epack-summary": "Whether the assigned policy has reached the computer.", "x-epack-goal": true},
+              "computer": {"type": "string", "x-epack-label": "Computer", "x-epack-summary": "Computer name.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"},
+              "policy_id": {"type": "string", "x-epack-label": "Policy ID", "x-epack-summary": "ID of the assigned GravityZone policy.", "x-epack-kind": "identifier"},
+              "policy_name": {"type": "string", "x-epack-label": "Policy name", "x-epack-summary": "Name of the assigned GravityZone security policy.", "x-epack-kind": "identifier", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"},
+              "applied": {"type": "boolean", "description": "True when the assigned policy has reached the computer", "x-epack-label": "Applied", "x-epack-summary": "Whether the assigned policy has reached the computer.", "x-epack-goal": true, "x-epack-kind": "status", "x-epack-topic": "vulnerability_management", "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html", "x-epack-on": "Applied", "x-epack-off": "Pending"},
               "modules_enabled": {
                 "type": ["array", "null"],
                 "description": "Protection modules GravityZone reports as enabled on the computer, empty for a computer without the agent",
                 "x-epack-label": "Modules enabled",
                 "x-epack-summary": "Protection modules enabled on the computer, such as antimalware and firewall. A computer without the GravityZone agent has none.",
-                "items": {"type": "string"}
+                "items": {"type": "string", "x-epack-kind": "text"},
+                "x-epack-topic": "vulnerability_management",
+                "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
               }
             }
           }
         }
-      }
+      },
+      "x-epack-topic": "vulnerability_management",
+      "x-epack-source": "https://www.bitdefender.com/business/support/en/77209-125277-public-api.html"
     },
     "diagnostics": {
       "type": "object",
@@ -190,9 +219,10 @@
       "x-epack-summary": "Permission errors and other warnings from the run.",
       "additionalProperties": false,
       "properties": {
-        "permission_errors": {"type": "array", "items": {"type": "string"}, "x-epack-label": "Permission errors", "x-epack-summary": "Sections left out because the API key lacks the GravityZone API they need."},
-        "warnings": {"type": "array", "items": {"type": "string"}, "x-epack-label": "Warnings", "x-epack-summary": "Problems during the run that left out part of a section."}
-      }
+        "permission_errors": {"type": "array", "items": {"type": "string", "x-epack-kind": "text"}, "x-epack-label": "Permission errors", "x-epack-summary": "Sections left out because the API key lacks the GravityZone API they need.", "x-epack-topic": "context"},
+        "warnings": {"type": "array", "items": {"type": "string", "x-epack-kind": "text"}, "x-epack-label": "Warnings", "x-epack-summary": "Problems during the run that left out part of a section.", "x-epack-topic": "context"}
+      },
+      "x-epack-topic": "context"
     }
   }
 }

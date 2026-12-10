@@ -209,6 +209,9 @@ func (c *Collector) collectPolicies(p *collectionPass) {
 	type policyRead struct {
 		row EndpointPolicyRow
 		err error
+		// noApplied is true when GravityZone left out whether the policy of a
+		// computer that may have the agent is applied.
+		noApplied bool
 	}
 	reads := make([]policyRead, 0, len(p.computers))
 	permissionDenied := false
@@ -220,6 +223,7 @@ func (c *Collector) collectPolicies(p *collectionPass) {
 			read.row.PolicyName = e.Policy.Name
 			read.row.Applied = e.Policy.Applied
 		}
+		read.noApplied = read.row.Applied == nil && (e.IsManaged == nil || *e.IsManaged)
 		if e.IsManaged != nil && !*e.IsManaged {
 			// No agent, so no modules; GravityZone has no details for it.
 			read.row.ModulesEnabled = []string{}
@@ -246,6 +250,10 @@ func (c *Collector) collectPolicies(p *collectionPass) {
 		rows[i] = read.row
 		if read.err != nil {
 			c.rec.NotCollected(at(fmt.Sprintf("/policies/per_endpoint/%d/modules_enabled", i)), read.err)
+		}
+		if read.noApplied {
+			c.rec.NotCollected(at(fmt.Sprintf("/policies/per_endpoint/%d/applied", i)),
+				componentsdk.CodeError(componentsdk.CodeInvalidResponse, fmt.Errorf("the endpoint lists gave the computer's policy with no applied")))
 		}
 	}
 	p.posture.Policies = &Policies{PerEndpoint: rows}
@@ -295,9 +303,14 @@ func (c *Collector) collectQuarantine(p *collectionPass) {
 	}
 
 	rows := make([]QuarantineRow, 0, len(items))
+	unplaced := 0
 	for _, item := range items {
-		computer := nameByID[item.EndpointID]
-		if computer == "" {
+		if item.EndpointID == "" {
+			unplaced++
+			continue
+		}
+		computer, inScope := nameByID[item.EndpointID]
+		if !inScope {
 			// Item belongs to an endpoint outside this run's scope (e.g. not
 			// a "computer" machine type); skip rather than emit an
 			// unidentified row.
@@ -325,6 +338,16 @@ func (c *Collector) collectQuarantine(p *collectionPass) {
 	q.PerComputer = kept
 	q.Truncated = truncated
 	q.TruncatedDropped = dropped
+	for i, row := range kept {
+		if row.ActionStatus == nil {
+			c.rec.NotCollected(at(fmt.Sprintf("/quarantine/per_computer/%d/action_status", i)),
+				componentsdk.CodeError(componentsdk.CodeInvalidResponse, fmt.Errorf("getQuarantineItemsList gave the item no actionStatus")))
+		}
+	}
+	if unplaced > 0 {
+		c.rec.Partial(at("/quarantine/per_computer"), unplaced, componentsdk.CodeError(componentsdk.CodeInvalidResponse,
+			fmt.Errorf("getQuarantineItemsList gave %d of %d items no endpointId, so they have no computer to go under", unplaced, len(items))))
+	}
 	if p.adErr != nil {
 		// Items on computers only the Active Directory folder lists have no
 		// computer name to go under.

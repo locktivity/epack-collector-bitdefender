@@ -82,9 +82,9 @@ func TestSignInSendsTheKeyAsBasicAuth(t *testing.T) {
 func TestListEndpointsAsksForWhatComplianceNeeds(t *testing.T) {
 	c, calls := testServer(t, func(call rpcCall) (int, any) {
 		if call.Params["page"] == float64(1) {
-			return http.StatusOK, result(map[string]any{"hasMoreRecords": true, "items": []map[string]any{{"id": "ep-1", "isManaged": true, "productOutdated": true}}})
+			return http.StatusOK, result(map[string]any{"hasMoreRecords": true, "items": []map[string]any{{"id": "ep-1", "machineType": 1, "isManaged": true, "productOutdated": true}}})
 		}
-		return http.StatusOK, result(map[string]any{"hasMoreRecords": false, "items": []map[string]any{{"id": "ep-2"}}})
+		return http.StatusOK, result(map[string]any{"hasMoreRecords": false, "items": []map[string]any{{"id": "ep-2", "machineType": 1}}})
 	})
 	endpoints, err := c.ListEndpoints(context.Background(), "group-1", true)
 	if err != nil {

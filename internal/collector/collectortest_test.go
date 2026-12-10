@@ -76,6 +76,12 @@ func answering(responses []collectortest.Response, op, match, body string) []col
 // not installed.
 const kitModulesReason = "GravityZone's getManagedEndpointDetails reference describes modules as the modules installed on the endpoint and their statuses, so a module it leaves out is not installed: https://www.bitdefender.com/business/support/en/77209-128484-getmanagedendpointdetails.html"
 
+const kitWaiverExpires = "2027-12-10"
+
+// kitRepeatsGaps is why the diagnostics and the availability list may change
+// under a fault without a gap of their own.
+const kitRepeatsGaps = "The diagnostics and the availability list repeat the run's gaps in text, so a fault changes them as it should."
+
 func TestCollectorKit(t *testing.T) {
 	clean := kitResponses(kitCleanTenant())
 	noFolder := kitResult(inventoryPage([]map[string]any{{"id": "grp-ad-servers", "name": "Active Directory Servers", "type": 4}}, 1, 1, 1))
@@ -403,16 +409,23 @@ func TestCollectorKit(t *testing.T) {
 			},
 		},
 		Required: []string{opSignIn},
-		// The diagnostics and the availability list repeat the gaps in text.
-		Ignore: map[string][]string{
-			artifactPath:   {"/diagnostics"},
-			normalizedPath: {"/availability"},
+		Waivers: []collectortest.Waiver{
+			{Check: collectortest.WaiveIgnore, Subject: artifactPath + " /diagnostics", Reason: kitRepeatsGaps, Expires: kitWaiverExpires},
+			{Check: collectortest.WaiveIgnore, Subject: normalizedPath + " /availability", Reason: kitRepeatsGaps, Expires: kitWaiverExpires},
+			{Check: collectortest.WaiveRecording, Subject: "bitdefender", Reason: "epack-collector-sandboxes has no GravityZone sandbox yet, so no test account's answers have been recorded.", Expires: kitWaiverExpires},
 		},
 		Operations: []string{opSignIn, opEndpoints, opInventory, opDetails, opQuarantine},
 		Faults:     gravityZoneFaults(),
 		Omissions: []collectortest.Omission{
 			{Operation: opDetails, Field: "/result/modules/edrSensor", Reason: kitModulesReason},
 			{Operation: opDetails, Field: "/result/modules/antimalware", Reason: kitModulesReason},
+			{Operation: opDetails, Field: "/result/modules/firewall", Reason: kitModulesReason},
+			{Operation: opDetails, Field: "/result/modules/deviceControl", Reason: kitModulesReason},
+		},
+		Populations: []collectortest.Population{
+			{Operation: opEndpoints, List: "/result/items", Reason: "getEndpointsList lists every endpoint in the company or group, so an empty page 1 is a company or group with no endpoints."},
+			{Operation: opInventory, List: "/result/items", Reason: "getNetworkInventoryItems lists every item the filter matches, so an empty list is no Active Directory folder, or a folder with no endpoints."},
+			{Operation: opQuarantine, List: "/result/items", Reason: "getQuarantineItemsList lists every quarantined item in the company, so an empty list is nothing in quarantine."},
 		},
 	})
 }

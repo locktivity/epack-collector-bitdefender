@@ -1,0 +1,17 @@
+{
+  "trust": {
+    "question": "What fraction of laptops are compliant?",
+    "summary": "The org-wide compliance percentage with the compliant and non-compliant computer counts, and the shares of computers with antimalware installed, antimalware healthy, and the EDR sensor installed. No computer names.",
+    "access": ["Network"]
+  },
+  "audit": {
+    "question": "Which laptops, and why?",
+    "summary": "A row per computer with its name, OS, and the managed, policy applied, and product outdated values behind its compliance. The endpoint-posture file adds the counts behind each percentage and a row per computer.",
+    "access": []
+  },
+  "internal": {
+    "question": "What's actually happening on each laptop?",
+    "summary": "Each computer's last successful scan, its assigned policy and enabled protection modules, and its quarantined items with threat name, status, date, and file name.",
+    "access": ["Quarantine"]
+  }
+}
