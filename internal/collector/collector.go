@@ -172,18 +172,21 @@ func (c *Collector) Collect(ctx context.Context, level componentsdk.Level) (*End
 	p.all = endpoints
 	p.computers = filterComputers(endpoints)
 
-	if normalized || (internal && details) {
+	audit := level.AtLeast(componentsdk.LevelAudit)
+	if normalized || (audit && details) {
 		c.status("Fetching endpoint details...")
 		c.readDetails(p)
 	}
 
 	c.summarizeCompliance(p)
-	if level.AtLeast(componentsdk.LevelAudit) {
+	if audit {
 		c.status("Building endpoint inventory...")
 		c.collectEndpoints(p)
 	}
-	if internal && details {
+	if audit && details {
 		c.collectPolicies(p)
+	}
+	if internal && details {
 		c.status("Fetching quarantine items...")
 		c.collectQuarantine(p)
 	}

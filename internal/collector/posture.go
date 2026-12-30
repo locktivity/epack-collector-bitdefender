@@ -75,7 +75,7 @@ type Endpoints struct {
 // percentage (so a reviewer can see *why* a machine is flagged
 // non-compliant, not just the aggregate). Internal adds the last successful
 // scan. Per-endpoint policy assignment and enabled modules live on the
-// separate Policies surface (internal-only), and quarantine activity lives
+// separate Policies surface, and quarantine activity lives
 // on the separate Quarantine surface (internal-only).
 type EndpointRow struct {
 	Name            string `json:"name"`
@@ -115,8 +115,8 @@ type QuarantineRow struct {
 	FilePathHash string `json:"file_path_hash,omitempty"`
 }
 
-// Policies is the assigned-policy / enforced-module inventory
-// (internal-only). This is the "what security controls are enforced on
+// Policies is the assigned-policy / enforced-module inventory (audit+).
+// This is the "what security controls are enforced on
 // this laptop" surface: which policy is assigned and whether it has taken
 // effect, plus which protection modules that policy has turned on for the
 // endpoint.

@@ -1,17 +1,17 @@
 {
   "trust": {
-    "question": "What fraction of laptops are compliant?",
+    "question": "Are controls operating effectively?",
     "summary": "The org-wide compliance percentage with the compliant and non-compliant computer counts, and the shares of computers with antimalware installed, antimalware healthy, and the EDR sensor installed. No computer names.",
     "access": ["Network"]
   },
   "audit": {
-    "question": "Which laptops, and why?",
-    "summary": "A row per computer with its name, OS, and the managed, policy applied, and product outdated values behind its compliance. The endpoint-posture file adds the counts behind each percentage and a row per computer.",
+    "question": "Can a reviewer independently verify the controls?",
+    "summary": "A row per computer with its name, OS, and the managed, policy applied, and product outdated values behind its compliance, and a row per computer with its assigned policy and enabled protection modules. The endpoint-posture file adds the counts behind each percentage and a row per computer.",
     "access": []
   },
   "internal": {
-    "question": "What's actually happening on each laptop?",
-    "summary": "Each computer's last successful scan, its assigned policy and enabled protection modules, and its quarantined items with threat name, status, date, and file name.",
+    "question": "Can someone investigate and remediate issues?",
+    "summary": "Each computer's last successful scan and its quarantined items with threat name, status, date, and file name.",
     "access": ["Quarantine"]
   }
 }

@@ -199,8 +199,8 @@ func reviewRank(compliant *bool) int {
 // collectPolicies gathers each computer's assigned policy, from the
 // endpoint list, and its enabled protection modules, from the
 // getManagedEndpointDetails answer readDetails got for each managed
-// computer. Internal-only. A failed detail call leaves that computer's
-// modules out with a gap.
+// computer. A failed detail call leaves that computer's modules out with a
+// gap.
 func (c *Collector) collectPolicies(p *collectionPass) {
 	if p.listErr != nil {
 		c.rec.NotCollected(at("/policies"), p.listErr)

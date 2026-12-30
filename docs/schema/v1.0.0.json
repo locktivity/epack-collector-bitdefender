@@ -175,7 +175,7 @@
     },
     "policies": {
       "type": "object",
-      "x-epack-level": "internal",
+      "x-epack-level": "audit",
       "description": "Assigned policy and enabled protection modules per computer",
       "x-epack-label": "Policies",
       "x-epack-summary": "Each computer's assigned policy and enabled protection modules.",

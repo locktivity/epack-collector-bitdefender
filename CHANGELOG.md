@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.2.5
 
+- An audit run lists each computer's assigned policy and enabled protection modules (`policies.per_endpoint[]`). Through v0.2.4 only an internal run did. An audit run needs no API beyond Network. It makes the same calls as before, except that a run whose `collect` leaves out `endpoint-posture` now also calls `getManagedEndpointDetails` once per computer with the agent. Last scans and quarantined items are still written only at internal.
 - The collector is built on epack v0.14.3.
 
 ## v0.2.4

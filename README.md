@@ -4,8 +4,8 @@ Collects endpoint compliance posture from [Bitdefender GravityZone](https://www.
 (Control Center's Public API) for inclusion in an [Evidence Pack](https://evidencepack.org).
 
 It follows the same three-level collection convention as `epack-collector-github`:
-`trust` (org-wide %), `audit` (per-computer inventory), `internal` (quarantine,
-last scan, and enforced policies per computer). See [docs/levels.md](docs/levels.md)
+`trust` (org-wide %), `audit` (per-computer inventory with
+assigned policies), `internal` (quarantine and last scan per computer). See [docs/levels.md](docs/levels.md)
 for the full breakdown.
 
 > **Scope note:** GravityZone's API doesn't distinguish "laptop" from
@@ -43,7 +43,7 @@ only what the configured level needs:
 |---------|-----------|------------|
 | Compliance %, endpoint inventory | **Network** (`getEndpointsList`, `getNetworkInventoryItems`) | trust / audit / internal |
 | Endpoint posture | **Network** (`getManagedEndpointDetails`) | trust / audit / internal |
-| Per-endpoint policy + enabled modules | **Network** (`getManagedEndpointDetails`) | internal |
+| Per-endpoint policy + enabled modules | **Network** (`getManagedEndpointDetails`) | audit / internal |
 | Quarantine inventory | **Quarantine** | internal |
 
 A missing API leaves just that surface out, with a gap in the collector
@@ -74,11 +74,11 @@ header asks.
   computers are in scope.
 - **audit**: adds `endpoints.per_endpoint[]`: name, OS, whether the
   computer is compliant, and the signals behind it (managed, policy
-  applied, product outdated).
+  applied, product outdated). Also adds `policies.per_endpoint[]`: each
+  computer's assigned policy and enabled protection modules.
 - **internal**: adds `endpoints.per_endpoint[].last_scan_*` (last successful
-  scan), `policies.per_endpoint[]` (assigned policy + enabled protection
-  modules per computer), and `quarantine.per_computer[]` (quarantined items
-  per computer, file path hashed rather than emitted in full).
+  scan) and `quarantine.per_computer[]` (quarantined items per computer,
+  file path hashed rather than emitted in full).
 
 At every level the collector also writes
 `artifacts/bitdefender.endpoint-posture.json` in the shared `evidencepack/endpoint-posture@v1` format: the share of computers with

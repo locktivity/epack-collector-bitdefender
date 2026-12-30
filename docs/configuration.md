@@ -61,7 +61,7 @@ level needs. A missing API leaves just that surface out, with a `permission_deni
 |---------|-----------|-------|------------|
 | Compliance %, endpoint inventory | **Network** | `getEndpointsList`, `getNetworkInventoryItems` | trust / audit / internal |
 | Endpoint posture (`endpoint-posture`) | **Network** | `getManagedEndpointDetails` | trust / audit / internal |
-| Per-endpoint policy + enabled modules | **Network** | `getManagedEndpointDetails` | internal |
+| Per-endpoint policy + enabled modules | **Network** | `getManagedEndpointDetails` | audit / internal |
 | Quarantine inventory | **Quarantine** | `getQuarantineItemsList` | internal |
 
 `trust` and `audit` only ever need the Network API. The collector reads the computers in

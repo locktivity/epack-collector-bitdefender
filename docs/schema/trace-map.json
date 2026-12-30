@@ -307,7 +307,7 @@
           },
           {
             "role": "assign",
-            "line": "internal/collector/collector.go:191"
+            "line": "internal/collector/collector.go:194"
           },
           {
             "role": "helper",
@@ -7763,7 +7763,7 @@
     "internal/collector/collector.go:170": "\t\tendpoints = mergeEndpoints(endpoints, inventory)",
     "internal/collector/collector.go:172": "\tp.all = endpoints",
     "internal/collector/collector.go:173": "\tp.computers = filterComputers(endpoints)",
-    "internal/collector/collector.go:191": "\tp.posture.Diagnostics = p.diag.toDiagnostics()",
+    "internal/collector/collector.go:194": "\tp.posture.Diagnostics = p.diag.toDiagnostics()",
     "internal/collector/compliance.go:35": "\ts := signals{managed: e.IsManaged, productOutdated: e.ProductOutdated}",
     "internal/collector/compliance.go:36": "\tif e.Policy != nil {",
     "internal/collector/compliance.go:37": "\t\ts.policyApplied = e.Policy.Applied",

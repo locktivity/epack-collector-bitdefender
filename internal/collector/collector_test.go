@@ -236,8 +236,11 @@ func TestCollect_Audit(t *testing.T) {
 	if !sawBob {
 		t.Error("expected bob-laptop in per-endpoint rows")
 	}
-	if p.Quarantine != nil || p.Policies != nil {
-		t.Error("audit must not populate quarantine or policies (internal-only)")
+	if p.Policies == nil || len(p.Policies.PerEndpoint) != 3 {
+		t.Errorf("policies = %+v, want a row per computer", p.Policies)
+	}
+	if p.Quarantine != nil {
+		t.Error("audit must not populate quarantine (internal-only)")
 	}
 }
 

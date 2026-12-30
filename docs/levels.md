@@ -6,9 +6,9 @@ Three cumulative levels, same convention as `epack-collector-github`:
 
 | Level | Question it answers | What's in the artifact |
 |---|---|---|
-| `trust` (default) | What fraction of laptops are compliant? | Org-wide compliance percentage only. No computer names. |
-| `audit` | Which laptops, and why? | Per-computer name, OS, and the booleans behind the compliance percentage. |
-| `internal` | What's actually happening on each laptop? | Last successful scan, quarantine activity, and enforced policy/modules, per computer. |
+| `trust` (default) | Are controls operating effectively? | Org-wide compliance percentage only. No computer names. |
+| `audit` | Can a reviewer independently verify the controls? | Per-computer name, OS, the booleans behind the compliance percentage, and the assigned policy and enabled protection modules. |
+| `internal` | Can someone investigate and remediate issues? | Last successful scan and quarantine activity, per computer. |
 
 ## Scope: what counts as a "laptop"
 
@@ -93,8 +93,8 @@ out, and the rows from `getEndpointsList` stay with a `partial` gap.
 
 ### Policies (`policies`)
 
-- **trust / audit**: omitted.
-- **internal**: `per_endpoint[]` rows — `policy_id`, `policy_name`,
+- **trust**: omitted.
+- **audit**: `per_endpoint[]` rows — `policy_id`, `policy_name`,
   `applied`, and `modules_enabled[]` (the protection modules GravityZone
   reports as turned on for that computer, e.g. `antimalware`, `firewall`,
   `deviceControl`). The policy assignment comes from the endpoint list.
